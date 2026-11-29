@@ -132,21 +132,23 @@
 </section>
 
 <section class="step" id="step-3" data-step="3">
-  <div class="step-head"><span class="num">3</span><div><h2>Install IRA's parts</h2><p class="meta">⏱ 10–20 minutes · downloads the tools IRA needs</p></div></div>
+  <div class="step-head"><span class="num">3</span><div><h2>Install IRA's parts</h2><p class="meta">⏱ 5–15 minutes · downloads the tools IRA needs</p></div></div>
+  <h3 class="easy">The easy way: one double-click</h3>
   <ol class="do">
-    <li>Open your <code>IRA</code> folder in File Explorer.</li>
-    <li>Click the <strong>address bar</strong> at the top (where it says <em>Documents › IRA</em>), type <code>powershell</code> and press <kbd>Enter</kbd>. A blue or black window opens, already inside the IRA folder.</li>
-    <li>Copy and paste these, <strong>one at a time</strong>, pressing <kbd>Enter</kbd> after each. Wait for each to finish.</li>
+    <li>Open your <code>IRA</code> folder and <strong>double-click</strong> <code>Setup IRA.bat</code>.</li>
+    <li>A black window opens and installs everything IRA needs, then puts an <strong>IRA icon on your desktop</strong>. Lots of text scrolling past is normal.</li>
+    <li>Wait until it says <strong>Setup finished!</strong>, then press any key to close it.</li>
   </ol>
-  <p class="cmd-label">① Make a private space for IRA</p>
-  <pre><code>py -3.11 -m venv Runtime\.venv</code></pre>
-  <p class="cmd-label">② Install everything IRA needs (the long one)</p>
-  <pre><code>Runtime\.venv\Scripts\python.exe -m pip install --upgrade pip
-Runtime\.venv\Scripts\python.exe -m pip install -r Application\requirements.txt</code></pre>
-  <p class="cmd-label">③ Install the browser IRA uses for web tasks</p>
-  <pre><code>Runtime\.venv\Scripts\python.exe -m playwright install chromium</code></pre>
-  <figure><img src="assets/steps/pip-install.svg" alt="PowerShell window finishing with 'Successfully installed'" loading="lazy" width="640" height="260"><figcaption>Lots of text scrolling past is normal. Wait for <em>Successfully installed</em>.</figcaption></figure>
-  <div class="callout tip">Already know Python? The short version is <code>pip install -r Application\requirements.txt</code>, but IRA's launch buttons expect the <code>Runtime\.venv</code> folder, so the commands above are the safe way.</div>
+  <figure><img src="assets/steps/pip-install.svg" alt="Setup window installing IRA's packages" loading="lazy" width="640" height="260"><figcaption>Takes 5–15 minutes. Wait for <em>Setup finished!</em></figcaption></figure>
+  <div class="callout tip">If it says <strong>Python was not found</strong>, go back to step 1 and make sure you ticked "Add python.exe to PATH". If it says <strong>Some packages failed</strong>, check your internet and double-click <code>Setup IRA.bat</code> again; it carries on from where it stopped.</div>
+  <details class="explain">
+    <summary>Prefer typing commands? (the manual way)</summary>
+    <p>Open the <code>IRA</code> folder, click the <strong>address bar</strong> at the top, type <code>powershell</code> and press <kbd>Enter</kbd>. Then paste these one at a time:</p>
+    <pre><code>py -3.11 -m venv Runtime\.venv
+Runtime\.venv\Scripts\python.exe -m pip install --upgrade pip
+Runtime\.venv\Scripts\python.exe -m pip install -r Application\requirements.txt
+Runtime\.venv\Scripts\python.exe -m playwright install chromium</code></pre>
+  </details>
   <label class="done-check"><input type="checkbox" data-done="3"> I finished this step</label>
 </section>
 
@@ -174,7 +176,7 @@ Runtime\.venv\Scripts\python.exe -m pip install -r Application\requirements.txt<
     <li>Click <strong>Copy</strong> and paste it in Notepad next to your Gemini key.</li>
   </ol>
   <figure><img src="assets/steps/xkiro-key.svg" alt="xKiro dashboard with API Keys, New key and Copy highlighted" loading="lazy" width="640" height="400"><figcaption>① API Keys. ② New key. ③ Copy. (Button names may differ slightly.)</figcaption></figure>
-  <details class="explain"><summary>Have another AI key? (OpenRouter, Groq, AIMLAPI)</summary><p>IRA can use those too. The setup window in step 8 has an <strong>Other API key</strong> box. Not needed to get started.</p></details>
+  <details class="explain"><summary>Have another AI key? (OpenRouter, Groq, AIMLAPI)</summary><p>IRA can use more services. The setup window in step 8 has an <strong>Another API (optional)</strong> box with a list: <strong>OpenRouter</strong> (free models), <strong>Groq</strong> (fast screen vision), <strong>AI/ML API</strong> and <strong>Composio</strong>. Each has a <em>How to get it?</em> link. Not needed to get started.</p></details>
   <label class="done-check"><input type="checkbox" data-done="5"> I finished this step</label>
 </section>
 
@@ -201,21 +203,23 @@ Runtime\.venv\Scripts\python.exe -m pip install -r Application\requirements.txt<
     <li>If Windows asks to allow the <strong>microphone</strong> or shows "Windows protected your PC", click <strong>Allow</strong> / <strong>More info → Run anyway</strong>.</li>
   </ol>
   <figure><img src="assets/steps/launch-ira.svg" alt="IRA folder with 'Launch IRA (debug).bat' highlighted and a black window saying IRA is ready" loading="lazy" width="640" height="400"><figcaption>Double-click "Launch IRA (debug).bat".</figcaption></figure>
-  <div class="callout tip"><strong>Want a desktop icon?</strong> Double-click <code>Install IRA Shortcut.bat</code> once. After that, open IRA from the desktop icon like any app, with no black window.</div>
+  <div class="callout tip"><strong>Every day after this:</strong> open IRA from the <strong>IRA icon on your desktop</strong> (step 3 made it). No black window. No icon? Double-click <code>Install IRA Shortcut.bat</code> once.</div>
   <label class="done-check"><input type="checkbox" data-done="7"> I finished this step</label>
 </section>
 
 <section class="step" id="step-8" data-step="8">
   <div class="step-head"><span class="num">8</span><div><h2>First-time setup inside IRA</h2><p class="meta">⏱ 3 minutes · IRA gets to know you</p></div></div>
-  <p>On a new computer, IRA opens a short setup window before anything else. Follow the screens:</p>
+  <p>On a new computer, IRA asks a few things before you start. It takes about 5 minutes and only happens once.</p>
+  <div class="callout phone"><strong>First: face unlock.</strong> IRA asks to <strong>register your face</strong> with the webcam, so it can unlock just for you. Look at the camera and follow the prompt. No webcam, or prefer not to? Choose <strong>password</strong> instead.</div>
+  <p>Then the <strong>Welcome to IRA</strong> window walks you through 5 short screens. <span class="hint">Tap any picture to see it bigger.</span></p>
   <div class="gallery">
-    <figure><img src="assets/steps/onboard-keys.svg" alt="Setup screen: boxes for Gemini, xKiro and other API keys" loading="lazy" width="640" height="400"><figcaption><b>A.</b> Paste your <strong>Gemini</strong> key (step 4), and your <strong>xKiro</strong> key (step 5) if you have one. Click Next.</figcaption></figure>
-    <figure><img src="assets/steps/onboard-ollama.svg" alt="Setup screen: Ollama found and model ready" loading="lazy" width="640" height="400"><figcaption><b>B.</b> IRA checks <strong>Ollama</strong> (step 6). If it's missing, it shows a download button.</figcaption></figure>
-    <figure><img src="assets/steps/onboard-profile.svg" alt="Setup screen: name, where you live, hobbies, news" loading="lazy" width="640" height="400"><figcaption><b>C.</b> Your <strong>name</strong> (IRA will call you by it), <strong>where you live</strong> (for weather and local news), your <strong>hobbies</strong>, and the <strong>news</strong> you like.</figcaption></figure>
-    <figure><img src="assets/steps/onboard-personality.svg" alt="Setup screen: choose Smart, Chatty or Custom personality" loading="lazy" width="640" height="400"><figcaption><b>D.</b> Pick how IRA should be: <strong>Smart</strong> (short, precise), <strong>Chatty</strong> (friendly talker), or <strong>Custom</strong> (describe it yourself).</figcaption></figure>
-    <figure><img src="assets/steps/onboard-done.svg" alt="Setup finished: IRA greets you by name" loading="lazy" width="640" height="400"><figcaption><b>E.</b> Press <strong>Enter</strong>. IRA greets you by name. Say hello! 🎉</figcaption></figure>
+    <figure><img src="assets/steps/onboarding-step1.png" alt="Welcome to IRA, screen 1: Your AI keys. Boxes for Gemini, Xkiro and Another API" loading="lazy" width="720" height="600"><figcaption><b>1 · Your AI keys.</b> Paste your <strong>Gemini</strong> key (step 4) and <strong>Xkiro</strong> key (step 5). <em>Another API</em> is optional. Lost? Click <em>How to get it?</em> next to each box. Click <strong>NEXT</strong>.</figcaption></figure>
+    <figure><img src="assets/steps/onboarding-step2.png" alt="Screen 2: Install Ollama, with buttons to open the download page, check again and download the model" loading="lazy" width="720" height="600"><figcaption><b>2 · Install Ollama.</b> If you did step 6 it shows as ready. If not, use <strong>OPEN OLLAMA DOWNLOAD PAGE</strong>, then <strong>I'VE INSTALLED IT · CHECK AGAIN</strong>, then <strong>DOWNLOAD MODEL</strong>.</figcaption></figure>
+    <figure><img src="assets/steps/onboarding-step3.png" alt="Screen 3: About you. Name, city, hobbies and news topics" loading="lazy" width="720" height="600"><figcaption><b>3 · About you.</b> Your <strong>name</strong> (IRA will call you by it), your <strong>city, state and country</strong> (for weather and local news), your <strong>hobbies</strong>, and tick the <strong>news</strong> you like: Technology, Cricket, Movies and more.</figcaption></figure>
+    <figure><img src="assets/steps/onboarding-step4.png" alt="Screen 4: Personality. Smart and concise, or Conversational" loading="lazy" width="720" height="600"><figcaption><b>4 · Personality.</b> Pick how IRA talks: <strong>Smart &amp; concise</strong> (short, to the point) or <strong>Conversational</strong> (friendly and chatty).</figcaption></figure>
+    <figure><img src="assets/steps/onboarding-step5.png" alt="Screen 5: All set. Summary with Edit buttons and an Enter IRA button" loading="lazy" width="720" height="600"><figcaption><b>5 · All set.</b> Check the summary (<strong>EDIT</strong> fixes anything), then click <strong>ENTER IRA</strong>. IRA greets you by name. Say hello! 🎉</figcaption></figure>
   </div>
-  <div class="callout tip">Your answers stay on your PC. You can change them later in IRA's settings.</div>
+  <div class="callout tip">Your keys and answers stay on your PC. To change them later: <strong>Settings → Profile</strong>, or <strong>Reset onboarding</strong> to run this setup again.</div>
   <label class="done-check"><input type="checkbox" data-done="8"> I finished this step</label>
   <div class="celebrate" id="celebrate" hidden>🎉 <strong>You did it!</strong> IRA is installed. Try saying <em>"What's the weather today?"</em> or <em>"Open Notepad and type hello"</em>.</div>
 </section>
@@ -225,8 +229,9 @@ Runtime\.venv\Scripts\python.exe -m pip install -r Application\requirements.txt<
   <div class="faq">
     <details><summary><code>py</code> is not recognized / Python not found</summary><p>Python wasn't added to PATH. Run the Python 3.11 installer again, choose <strong>Modify</strong> → Next → tick <strong>Add Python to environment variables</strong>. Then close and reopen PowerShell.</p></details>
     <details><summary>"No Python at …" or "py -3.11" not found</summary><p>You have a different Python version. Install <a href="https://www.python.org/downloads/release/python-3119/" target="_blank" rel="noopener">Python 3.11.9</a> as in step 1.</p></details>
-    <details><summary>The install in step 3 stopped with red text</summary><p>Usually the internet dropped. Run the same command again; it picks up where it stopped. If it mentions <em>Microsoft Visual C++</em>, install <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" target="_blank" rel="noopener">the Visual C++ Redistributable</a> and retry.</p></details>
-    <details><summary>The black window opens and closes immediately</summary><p>Step 3 didn't finish, so <code>Runtime\.venv</code> is missing. Do step 3 again inside the IRA folder. Also check that <code>Launch IRA (debug).bat</code> is directly inside the IRA folder, not one folder deeper.</p></details>
+    <details><summary>The install in step 3 stopped with red text</summary><p>Usually the internet dropped. Double-click <code>Setup IRA.bat</code> again; it picks up where it stopped. If it mentions <em>Microsoft Visual C++</em>, install <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" target="_blank" rel="noopener">the Visual C++ Redistributable</a> and retry.</p></details>
+    <details><summary>The black window opens and closes immediately</summary><p>Step 3 didn't finish, so <code>Runtime\.venv</code> is missing. Double-click <code>Setup IRA.bat</code> again and wait for <em>Setup finished!</em>. Also check that <code>Launch IRA (debug).bat</code> is directly inside the IRA folder, not one folder deeper.</p></details>
+    <details><summary>Face unlock doesn't recognise me / the camera won't start</summary><p>Use the <strong>password</strong> option instead. Close other apps using the webcam (Zoom, Teams, Camera) and check Windows Settings → Privacy &amp; security → <strong>Camera</strong> is on for desktop apps.</p></details>
     <details><summary>"Windows protected your PC"</summary><p>Click <strong>More info</strong> → <strong>Run anyway</strong>. It appears because IRA is a new app Windows hasn't seen before.</p></details>
     <details><summary>IRA doesn't hear me</summary><p>Windows Settings → Privacy &amp; security → <strong>Microphone</strong> → turn on access for desktop apps. Check the right mic is the default in Sound settings.</p></details>
     <details><summary>Gemini says "API key not valid" or "quota exceeded"</summary><p>Copy the key again from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">AI Studio</a> with no spaces. "Quota" means the free limit is used up for now; IRA switches to xKiro or Ollama, and Gemini works again later.</p></details>

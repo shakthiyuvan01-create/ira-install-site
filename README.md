@@ -42,16 +42,17 @@ If you add or remove a step, keep the `<input type="checkbox" data-done="N">` at
 The step pictures are clean drawings (SVG mockups), so the site looks complete out of the box.
 To use a real screenshot instead, save it as a PNG in `assets/steps/` and change the `src` in `index.html`,
 e.g. `assets/steps/gemini-key.svg` → `assets/steps/gemini-key.png`.
-Screenshots worth capturing (blur any API keys first):
+The first-run setup pictures (`onboarding-step1..5.png`) are already real screenshots of IRA.
+Screenshots worth capturing for the rest (blur any API keys first):
 
 | File | Screenshot |
 | --- | --- |
 | `python-installer` | Python 3.11 installer first screen, "Add python.exe to PATH" ticked |
 | `github-download` | Ira-V1.0 GitHub page with the Code menu open |
 | `extract-zip` | Right-click menu on the ZIP showing "Extract All" |
-| `pip-install` | PowerShell at the end of the requirements install |
+| `pip-install` | The `Setup IRA.bat` window showing "Setup finished!" |
 | `gemini-key` | aistudio.google.com/apikey with "Create API key" |
 | `xkiro-key` | xKiro dashboard API Keys page |
 | `ollama-pull` | PowerShell after `ollama pull qwen3:4b-instruct` |
 | `launch-ira` | IRA folder with "Launch IRA (debug).bat" selected |
-| `onboard-*` | IRA's own first-run setup screens (keys, Ollama, profile, personality, done) |
+

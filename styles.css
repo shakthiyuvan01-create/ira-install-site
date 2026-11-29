@@ -125,3 +125,5 @@ details p,details ul{margin:10px 0 14px}
   pre code{white-space:pre-wrap;word-break:break-all}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.easy{margin:4px 0 0;font-size:18px}
+.hint{color:var(--muted);font-size:14px}
