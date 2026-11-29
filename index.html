@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install IRA · Your personal AI assistant</title>
+<meta name="description" content="A friendly, step-by-step guide to installing IRA, the personal voice AI assistant, on a Windows PC. No experience needed.">
+<meta name="theme-color" content="#0b0d1f">
+<meta property="og:title" content="Install IRA in minutes">
+<meta property="og:description" content="Your personal AI assistant. Follow 8 simple steps, with pictures.">
+<meta property="og:image" content="assets/ira.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem("ira-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#start">Skip to the steps</a>
+
+<header class="topbar">
+  <a class="brand" href="#top"><img src="assets/favicon.png" alt="" width="28" height="28"> IRA</a>
+  <div class="progress" aria-hidden="true"><span id="progressFill"></span></div>
+  <span class="progress-label" id="progressLabel">0 of 8 done</span>
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Light / dark">
+    <svg class="sun" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+    <svg class="moon" viewBox="0 0 24 24" width="20" height="20"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg>
+  </button>
+</header>
+
+<section class="hero" id="top">
+  <div class="orb" aria-hidden="true"></div>
+  <img src="assets/ira.png" alt="IRA logo" class="hero-logo" width="140" height="140">
+  <h1>Meet <span class="grad">IRA</span></h1>
+  <p class="tagline">Your personal AI assistant, installable in minutes.</p>
+  <p class="sub">Talk to it, ask it anything, and let it help on your PC. This page walks you through every click. No computer skills needed.</p>
+  <div class="hero-cta">
+    <a class="btn primary" href="#step-1">Start installing ↓</a>
+    <a class="btn ghost" href="https://github.com/shakthiyuvan01-create/Ira-V1.0" target="_blank" rel="noopener">View on GitHub</a>
+  </div>
+  <ul class="hero-facts">
+    <li><strong>⏱ 30–45 min</strong><span>mostly waiting for downloads</span></li>
+    <li><strong>💸 Free</strong><span>all keys have free tiers</span></li>
+    <li><strong>🪟 Windows 10/11</strong><span>64-bit PC or laptop</span></li>
+  </ul>
+</section>
+
+<section class="features" aria-labelledby="how">
+  <h2 id="how">How IRA works</h2>
+  <div class="cards">
+    <article class="card">
+      <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><defs><linearGradient id="fg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><circle cx="32" cy="32" r="28" fill="none" stroke="url(#fg1)" stroke-width="3"/><g stroke="url(#fg1)" stroke-width="4" stroke-linecap="round"><path d="M18 32v0M25 24v16M32 18v28M39 24v16M46 32v0"/></g></svg>
+      <h3>Voice HUD</h3>
+      <p>Just talk. A glowing orb listens, thinks and answers out loud, in any language. You can type too.</p>
+    </article>
+    <article class="card">
+      <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><g fill="url(#fg1)"><circle cx="32" cy="32" r="6"/><circle cx="12" cy="20" r="4"/><circle cx="52" cy="16" r="3"/><circle cx="50" cy="46" r="4"/><circle cx="16" cy="48" r="3"/></g><g stroke="url(#fg1)" stroke-width="1.5" opacity=".7"><path d="M32 32L12 20M32 32L52 16M32 32L50 46M32 32L16 48M12 20L16 48"/></g></svg>
+      <h3>Knowledge Galaxy</h3>
+      <p>Everything IRA learns about you becomes a 3D star map of notes you can explore and search.</p>
+    </article>
+    <article class="card">
+      <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><g fill="none" stroke="url(#fg1)" stroke-width="3" stroke-linecap="round"><path d="M8 20V12a4 4 0 0 1 4-4h8M44 8h8a4 4 0 0 1 4 4v8M56 44v8a4 4 0 0 1-4 4h-8M20 56h-8a4 4 0 0 1-4-4v-8"/><circle cx="32" cy="28" r="9"/><path d="M18 50c3-8 9-11 14-11s11 3 14 11"/></g></svg>
+      <h3>Face unlock</h3>
+      <p>IRA can recognise your face through the webcam and unlock itself, with a password as backup.</p>
+    </article>
+  </div>
+</section>
+
+<div class="layout" id="start">
+  <nav class="toc" aria-label="Steps">
+    <p class="toc-title">Your steps</p>
+    <ol>
+      <li><a href="#step-0">Before you start</a></li>
+      <li><a href="#step-1"><b>1</b> Install Python</a></li>
+      <li><a href="#step-2"><b>2</b> Download IRA</a></li>
+      <li><a href="#step-3"><b>3</b> Install IRA's parts</a></li>
+      <li><a href="#step-4"><b>4</b> Gemini API key</a></li>
+      <li><a href="#step-5"><b>5</b> xKiro API key</a></li>
+      <li><a href="#step-6"><b>6</b> Install Ollama</a></li>
+      <li><a href="#step-7"><b>7</b> Launch IRA</a></li>
+      <li><a href="#step-8"><b>8</b> First-time setup</a></li>
+      <li><a href="#help">Help, something broke</a></li>
+    </ol>
+  </nav>
+
+<main>
+
+<section class="step intro" id="step-0">
+  <h2>Before you start</h2>
+  <div class="callout phone"><strong>📱 Reading this on your phone?</strong> That's fine. Keep this page open on your phone and do the steps on your <strong>Windows computer</strong>. IRA runs on the PC; the phone is just your instruction manual.</div>
+  <p>You need:</p>
+  <ul class="checks">
+    <li>A Windows 10 or 11 PC with <strong>8 GB RAM</strong> or more (16 GB is better) and <strong>15 GB free space</strong>.</li>
+    <li>A <strong>microphone</strong> and <strong>speakers or headphones</strong>. A webcam is optional (for face unlock).</li>
+    <li>Internet, and a <strong>Google account</strong> (Gmail works) for the free Gemini key.</li>
+  </ul>
+  <details class="explain">
+    <summary>New to computers? Read these 3 tiny tips first</summary>
+    <ul>
+      <li><strong>Double-click</strong> = click the left mouse button twice quickly.</li>
+      <li><strong>PowerShell</strong> is a window where you paste commands. Every grey command box on this page has a <span class="kbdlike">Copy</span> button. Click it, then in PowerShell <strong>right-click</strong> to paste and press <kbd>Enter</kbd>.</li>
+      <li>Tick <strong>"I finished this step"</strong> at the end of each step. The bar at the top shows your progress, and it remembers even if you close the page.</li>
+    </ul>
+  </details>
+</section>
+
+<section class="step" id="step-1" data-step="1">
+  <div class="step-head"><span class="num">1</span><div><h2>Install Python</h2><p class="meta">⏱ 5 minutes · Python is the language IRA is written in</p></div></div>
+  <ol class="do">
+    <li>Open <a href="https://www.python.org/downloads/release/python-3119/" target="_blank" rel="noopener">python.org → Python 3.11.9</a>, scroll down to <em>Files</em>, and click <strong>Windows installer (64-bit)</strong>.</li>
+    <li>Open the file you downloaded (it's in your <em>Downloads</em> folder).</li>
+    <li><strong>Very important:</strong> at the bottom, tick <mark>Add python.exe to PATH</mark>.</li>
+    <li>Click <strong>Install Now</strong>. Wait for "Setup was successful", then click <strong>Close</strong>.</li>
+  </ol>
+  <figure><img src="assets/steps/python-installer.svg" alt="Python installer with 'Add python.exe to PATH' ticked and 'Install Now' highlighted" loading="lazy" width="640" height="400"><figcaption>① Tick "Add python.exe to PATH". ② Click Install Now.</figcaption></figure>
+  <div class="callout warn"><strong>Use Python 3.11.</strong> Newer versions (3.13, 3.14) can break some of IRA's parts. If you already have another version, that's OK: install 3.11 as well.</div>
+  <label class="done-check"><input type="checkbox" data-done="1"> I finished this step</label>
+</section>
+
+<section class="step" id="step-2" data-step="2">
+  <div class="step-head"><span class="num">2</span><div><h2>Download IRA</h2><p class="meta">⏱ 3 minutes · get IRA's files from GitHub</p></div></div>
+  <ol class="do">
+    <li>Open <a href="https://github.com/shakthiyuvan01-create/Ira-V1.0" target="_blank" rel="noopener">github.com/shakthiyuvan01-create/Ira-V1.0</a>.</li>
+    <li>Click the green <strong>&lt;&gt; Code</strong> button, then <strong>Download ZIP</strong>.</li>
+  </ol>
+  <figure><img src="assets/steps/github-download.svg" alt="GitHub page with the green Code button and Download ZIP highlighted" loading="lazy" width="640" height="400"><figcaption>① Click Code. ② Click Download ZIP.</figcaption></figure>
+  <ol class="do" start="3">
+    <li>Open your <em>Downloads</em> folder, <strong>right-click</strong> the ZIP and choose <strong>Extract All…</strong>, then <strong>Extract</strong>.</li>
+    <li>Move the extracted folder into <strong>Documents</strong> and rename it to just <code>IRA</code>.</li>
+  </ol>
+  <figure><img src="assets/steps/extract-zip.svg" alt="Right-click menu on the ZIP file with Extract All highlighted" loading="lazy" width="640" height="400"><figcaption>Right-click the ZIP → Extract All.</figcaption></figure>
+  <div class="callout tip"><strong>Good place:</strong> <code>C:\Users\YourName\Documents\IRA</code>. Inside it you should see folders called <code>Application</code> and <code>Branding</code>, and a file called <code>Launch IRA (debug).bat</code>. If you see only one folder inside, open it: that's the real IRA folder.</div>
+  <label class="done-check"><input type="checkbox" data-done="2"> I finished this step</label>
+</section>
+
+<section class="step" id="step-3" data-step="3">
+  <div class="step-head"><span class="num">3</span><div><h2>Install IRA's parts</h2><p class="meta">⏱ 10–20 minutes · downloads the tools IRA needs</p></div></div>
+  <ol class="do">
+    <li>Open your <code>IRA</code> folder in File Explorer.</li>
+    <li>Click the <strong>address bar</strong> at the top (where it says <em>Documents › IRA</em>), type <code>powershell</code> and press <kbd>Enter</kbd>. A blue or black window opens, already inside the IRA folder.</li>
+    <li>Copy and paste these, <strong>one at a time</strong>, pressing <kbd>Enter</kbd> after each. Wait for each to finish.</li>
+  </ol>
+  <p class="cmd-label">① Make a private space for IRA</p>
+  <pre><code>py -3.11 -m venv Runtime\.venv</code></pre>
+  <p class="cmd-label">② Install everything IRA needs (the long one)</p>
+  <pre><code>Runtime\.venv\Scripts\python.exe -m pip install --upgrade pip
+Runtime\.venv\Scripts\python.exe -m pip install -r Application\requirements.txt</code></pre>
+  <p class="cmd-label">③ Install the browser IRA uses for web tasks</p>
+  <pre><code>Runtime\.venv\Scripts\python.exe -m playwright install chromium</code></pre>
+  <figure><img src="assets/steps/pip-install.svg" alt="PowerShell window finishing with 'Successfully installed'" loading="lazy" width="640" height="260"><figcaption>Lots of text scrolling past is normal. Wait for <em>Successfully installed</em>.</figcaption></figure>
+  <div class="callout tip">Already know Python? The short version is <code>pip install -r Application\requirements.txt</code>, but IRA's launch buttons expect the <code>Runtime\.venv</code> folder, so the commands above are the safe way.</div>
+  <label class="done-check"><input type="checkbox" data-done="3"> I finished this step</label>
+</section>
+
+<section class="step" id="step-4" data-step="4">
+  <div class="step-head"><span class="num">4</span><div><h2>Get your Gemini API key</h2><p class="meta">⏱ 2 minutes · free · this is IRA's main brain</p></div></div>
+  <p>An <strong>API key</strong> is like a password that lets IRA use Google's Gemini AI. It's free for normal use.</p>
+  <ol class="do">
+    <li>Open <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> and sign in with your Google (Gmail) account. Accept the terms if asked.</li>
+    <li>Click <strong>Get API key</strong> on the left (you may already be there).</li>
+    <li>Click <strong>Create API key</strong>. If it asks for a project, pick the one it suggests.</li>
+    <li>Click <strong>Copy</strong>. Paste it into Notepad for now; you'll give it to IRA in step 8. It starts with <code>AIza</code>.</li>
+  </ol>
+  <figure><img src="assets/steps/gemini-key.svg" alt="Google AI Studio API keys page with Get API key, Create API key and Copy highlighted" loading="lazy" width="640" height="400"><figcaption>① Get API key. ② Create API key. ③ Copy.</figcaption></figure>
+  <div class="callout warn"><strong>Keep it secret.</strong> Don't send your key to anyone or post it in a screenshot. Each person uses their own key.</div>
+  <label class="done-check"><input type="checkbox" data-done="4"> I finished this step</label>
+</section>
+
+<section class="step" id="step-5" data-step="5">
+  <div class="step-head"><span class="num">5</span><div><h2>Get your xKiro API key</h2><p class="meta">⏱ 3 minutes · optional backup brain</p></div></div>
+  <p>xKiro gives IRA a second AI to use when Gemini is busy. You can skip this step and add it later.</p>
+  <ol class="do">
+    <li>Open <a href="https://xkiro.com" target="_blank" rel="noopener">xkiro.com</a> and click <strong>Sign up</strong>. Create an account (Google sign-in or email).</li>
+    <li>In your dashboard, open <strong>API Keys</strong>.</li>
+    <li>Click <strong>New key</strong> (or <em>Create key</em>), name it <code>IRA</code>, and create it.</li>
+    <li>Click <strong>Copy</strong> and paste it in Notepad next to your Gemini key.</li>
+  </ol>
+  <figure><img src="assets/steps/xkiro-key.svg" alt="xKiro dashboard with API Keys, New key and Copy highlighted" loading="lazy" width="640" height="400"><figcaption>① API Keys. ② New key. ③ Copy. (Button names may differ slightly.)</figcaption></figure>
+  <details class="explain"><summary>Have another AI key? (OpenRouter, Groq, AIMLAPI)</summary><p>IRA can use those too. The setup window in step 8 has an <strong>Other API key</strong> box. Not needed to get started.</p></details>
+  <label class="done-check"><input type="checkbox" data-done="5"> I finished this step</label>
+</section>
+
+<section class="step" id="step-6" data-step="6">
+  <div class="step-head"><span class="num">6</span><div><h2>Install Ollama</h2><p class="meta">⏱ 10 minutes · lets IRA think offline, on your own PC</p></div></div>
+  <ol class="do">
+    <li>Open <a href="https://ollama.com/download/windows" target="_blank" rel="noopener">ollama.com/download/windows</a> and click <strong>Download for Windows</strong>.</li>
+    <li>Open the downloaded <code>OllamaSetup.exe</code> and click <strong>Install</strong>. A small llama icon appears near the clock when it's running.</li>
+    <li>Open a <strong>new</strong> PowerShell window (press <kbd>⊞ Win</kbd>, type <em>PowerShell</em>, press <kbd>Enter</kbd>) and download IRA's offline model (about 2.5 GB):</li>
+  </ol>
+  <pre><code>ollama pull qwen3:4b-instruct</code></pre>
+  <p class="cmd-label">Check it worked. You should see <code>qwen3:4b-instruct</code> in the list:</p>
+  <pre><code>ollama list</code></pre>
+  <figure><img src="assets/steps/ollama-pull.svg" alt="PowerShell showing ollama pull finishing with success, then ollama list" loading="lazy" width="640" height="290"><figcaption>Wait for <em>success</em>.</figcaption></figure>
+  <div class="callout tip">Without a graphics card, offline answers can take 20–90 seconds. That's why IRA uses Gemini first and Ollama only as backup. IRA starts Ollama by itself when it needs it.</div>
+  <label class="done-check"><input type="checkbox" data-done="6"> I finished this step</label>
+</section>
+
+<section class="step" id="step-7" data-step="7">
+  <div class="step-head"><span class="num">7</span><div><h2>Launch IRA</h2><p class="meta">⏱ 1 minute · the exciting part</p></div></div>
+  <ol class="do">
+    <li>Open your <code>IRA</code> folder and <strong>double-click</strong> <code>Launch IRA (debug).bat</code>.</li>
+    <li>A black window opens. <strong>Leave it open</strong>: it shows any errors. The first start takes about a minute.</li>
+    <li>If Windows asks to allow the <strong>microphone</strong> or shows "Windows protected your PC", click <strong>Allow</strong> / <strong>More info → Run anyway</strong>.</li>
+  </ol>
+  <figure><img src="assets/steps/launch-ira.svg" alt="IRA folder with 'Launch IRA (debug).bat' highlighted and a black window saying IRA is ready" loading="lazy" width="640" height="400"><figcaption>Double-click "Launch IRA (debug).bat".</figcaption></figure>
+  <div class="callout tip"><strong>Want a desktop icon?</strong> Double-click <code>Install IRA Shortcut.bat</code> once. After that, open IRA from the desktop icon like any app, with no black window.</div>
+  <label class="done-check"><input type="checkbox" data-done="7"> I finished this step</label>
+</section>
+
+<section class="step" id="step-8" data-step="8">
+  <div class="step-head"><span class="num">8</span><div><h2>First-time setup inside IRA</h2><p class="meta">⏱ 3 minutes · IRA gets to know you</p></div></div>
+  <p>On a new computer, IRA opens a short setup window before anything else. Follow the screens:</p>
+  <div class="gallery">
+    <figure><img src="assets/steps/onboard-keys.svg" alt="Setup screen: boxes for Gemini, xKiro and other API keys" loading="lazy" width="640" height="400"><figcaption><b>A.</b> Paste your <strong>Gemini</strong> key (step 4), and your <strong>xKiro</strong> key (step 5) if you have one. Click Next.</figcaption></figure>
+    <figure><img src="assets/steps/onboard-ollama.svg" alt="Setup screen: Ollama found and model ready" loading="lazy" width="640" height="400"><figcaption><b>B.</b> IRA checks <strong>Ollama</strong> (step 6). If it's missing, it shows a download button.</figcaption></figure>
+    <figure><img src="assets/steps/onboard-profile.svg" alt="Setup screen: name, where you live, hobbies, news" loading="lazy" width="640" height="400"><figcaption><b>C.</b> Your <strong>name</strong> (IRA will call you by it), <strong>where you live</strong> (for weather and local news), your <strong>hobbies</strong>, and the <strong>news</strong> you like.</figcaption></figure>
+    <figure><img src="assets/steps/onboard-personality.svg" alt="Setup screen: choose Smart, Chatty or Custom personality" loading="lazy" width="640" height="400"><figcaption><b>D.</b> Pick how IRA should be: <strong>Smart</strong> (short, precise), <strong>Chatty</strong> (friendly talker), or <strong>Custom</strong> (describe it yourself).</figcaption></figure>
+    <figure><img src="assets/steps/onboard-done.svg" alt="Setup finished: IRA greets you by name" loading="lazy" width="640" height="400"><figcaption><b>E.</b> Press <strong>Enter</strong>. IRA greets you by name. Say hello! 🎉</figcaption></figure>
+  </div>
+  <div class="callout tip">Your answers stay on your PC. You can change them later in IRA's settings.</div>
+  <label class="done-check"><input type="checkbox" data-done="8"> I finished this step</label>
+  <div class="celebrate" id="celebrate" hidden>🎉 <strong>You did it!</strong> IRA is installed. Try saying <em>"What's the weather today?"</em> or <em>"Open Notepad and type hello"</em>.</div>
+</section>
+
+<section class="step" id="help">
+  <div class="step-head"><span class="num help">?</span><div><h2>Help, something broke</h2><p class="meta">Find your problem, try the fix</p></div></div>
+  <div class="faq">
+    <details><summary><code>py</code> is not recognized / Python not found</summary><p>Python wasn't added to PATH. Run the Python 3.11 installer again, choose <strong>Modify</strong> → Next → tick <strong>Add Python to environment variables</strong>. Then close and reopen PowerShell.</p></details>
+    <details><summary>"No Python at …" or "py -3.11" not found</summary><p>You have a different Python version. Install <a href="https://www.python.org/downloads/release/python-3119/" target="_blank" rel="noopener">Python 3.11.9</a> as in step 1.</p></details>
+    <details><summary>The install in step 3 stopped with red text</summary><p>Usually the internet dropped. Run the same command again; it picks up where it stopped. If it mentions <em>Microsoft Visual C++</em>, install <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" target="_blank" rel="noopener">the Visual C++ Redistributable</a> and retry.</p></details>
+    <details><summary>The black window opens and closes immediately</summary><p>Step 3 didn't finish, so <code>Runtime\.venv</code> is missing. Do step 3 again inside the IRA folder. Also check that <code>Launch IRA (debug).bat</code> is directly inside the IRA folder, not one folder deeper.</p></details>
+    <details><summary>"Windows protected your PC"</summary><p>Click <strong>More info</strong> → <strong>Run anyway</strong>. It appears because IRA is a new app Windows hasn't seen before.</p></details>
+    <details><summary>IRA doesn't hear me</summary><p>Windows Settings → Privacy &amp; security → <strong>Microphone</strong> → turn on access for desktop apps. Check the right mic is the default in Sound settings.</p></details>
+    <details><summary>Gemini says "API key not valid" or "quota exceeded"</summary><p>Copy the key again from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">AI Studio</a> with no spaces. "Quota" means the free limit is used up for now; IRA switches to xKiro or Ollama, and Gemini works again later.</p></details>
+    <details><summary><code>ollama</code> is not recognized</summary><p>Close PowerShell and open a new one after installing Ollama. If it still fails, restart the PC.</p></details>
+    <details><summary>Answers are very slow</summary><p>IRA is using offline Ollama because Gemini isn't working. Check your Gemini key and internet. Closing browser tabs frees memory and helps too.</p></details>
+  </div>
+  <p class="still">Still stuck? Copy the red text from the black window and send it to the person who shared this page.</p>
+</section>
+
+</main>
+</div>
+
+<footer class="footer">
+  <img src="assets/favicon.png" alt="" width="32" height="32">
+  <p><a href="https://github.com/shakthiyuvan01-create/Ira-V1.0" target="_blank" rel="noopener">IRA on GitHub</a> · Built by Yuvan</p>
+  <p class="small">IRA is a personal project. Gemini, xKiro, Ollama and Python are their owners' products.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
