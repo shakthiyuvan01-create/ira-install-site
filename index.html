@@ -104,6 +104,22 @@
   </details>
 </section>
 
+<section class="step intro" id="exe">
+  <h2>Easiest way: download the installer</h2>
+  <p>No Python, Git or PowerShell needed. Download IRA, double-click it and click <strong>Next</strong> a few times. It installs just for you (no admin password) and adds IRA to the Start menu.</p>
+  <p><a class="btn primary" href="https://github.com/shakthiyuvan01-create/Ira-V1.0/releases/latest/download/IRA-Setup.exe">⬇ Download IRA-Setup.exe</a> <a class="btn ghost" href="https://github.com/shakthiyuvan01-create/Ira-V1.0/releases/latest" target="_blank" rel="noopener">Release notes</a></p>
+  <p>About 1 GB, always the newest version. When it finishes, IRA opens its setup screens; carry on at <a href="#step-4">step 4</a>.</p>
+  <div class="callout warn"><strong>"Windows protected your PC"?</strong> Click <strong>More info → Run anyway</strong>. If <strong>Smart App Control</strong> is on, it blocks the installer with no override because it isn't signed yet; use the one-line install below instead.</div>
+  <div class="callout tip"><strong>New version?</strong> Run the newest IRA-Setup.exe over the old one. It keeps your keys, memory and persona.</div>
+</section>
+
+<section class="step intro" id="quick">
+  <h2>Fastest way: one line, does steps 1 to 3 for you</h2>
+  <p>Recommended on Windows 11, because it also gets past <strong>Smart App Control</strong>. Open the Start menu, type <code>PowerShell</code>, press <kbd>Enter</kbd>, then paste this line and press <kbd>Enter</kbd>:</p>
+  <pre><code>irm https://raw.githubusercontent.com/shakthiyuvan01-create/Ira-V1.0/main/Install-IRA.ps1 | iex</code></pre>
+  <p>It installs Python 3.11 if needed, downloads IRA into <code>C:\Users\YourName\IRA</code>, runs the setup and puts an <strong>IRA icon on your desktop</strong>. When it says <em>Setup finished!</em>, tick steps 1 to 3 and carry on at <a href="#step-4">step 4</a>.</p>
+</section>
+
 <section class="step" id="step-1" data-step="1">
   <div class="step-head"><span class="num">1</span><div><h2>Install Python</h2><p class="meta">⏱ 5 minutes · Python is the language IRA is written in</p></div></div>
   <ol class="do">
@@ -125,11 +141,19 @@
   </ol>
   <figure><img src="assets/steps/github-download.svg" alt="GitHub page with the green Code button and Download ZIP highlighted" loading="lazy" width="640" height="400"><figcaption>① Click Code. ② Click Download ZIP.</figcaption></figure>
   <ol class="do" start="3">
-    <li>Open your <em>Downloads</em> folder, <strong>right-click</strong> the ZIP and choose <strong>Extract All…</strong>, then <strong>Extract</strong>.</li>
+    <li>Open your <em>Downloads</em> folder, <strong>right-click</strong> the ZIP and choose <strong>Properties</strong>. At the bottom, tick <mark>Unblock</mark> and click <strong>OK</strong>. (No Unblock box? Then it's already fine.) This stops Smart App Control from blocking IRA later.</li>
+    <li><strong>Right-click</strong> the ZIP again and choose <strong>Extract All…</strong>, then <strong>Extract</strong>.</li>
     <li>Move the extracted folder into <strong>Documents</strong> and rename it to just <code>IRA</code>.</li>
   </ol>
   <figure><img src="assets/steps/extract-zip.svg" alt="Right-click menu on the ZIP file with Extract All highlighted" loading="lazy" width="640" height="400"><figcaption>Right-click the ZIP → Extract All.</figcaption></figure>
-  <div class="callout tip"><strong>Good place:</strong> <code>C:\Users\YourName\Documents\IRA</code>. Inside it you should see folders called <code>Application</code> and <code>Branding</code>, and a file called <code>Launch IRA (debug).bat</code>. If you see only one folder inside, open it: that's the real IRA folder.</div>
+  <div class="callout tip"><strong>Good place:</strong> <code>C:\Users\YourName\Documents\IRA</code>. Inside it you should see a folder called <code>Application</code>. If you see only one folder inside, open it: that's the real IRA folder.</div>
+  <div class="callout info"><strong>The three files you'll use</strong>, all sitting directly in the <code>IRA</code> folder:
+    <ul>
+      <li><code>Setup IRA.bat</code>: installs everything IRA needs (step 3). Run it again any time to repair an install.</li>
+      <li><code>Launch IRA (debug).bat</code>: starts IRA with a black window that shows errors (step 7).</li>
+      <li><code>Install IRA Shortcut.bat</code>: puts the IRA icon on your desktop if it's missing.</li>
+    </ul>
+  </div>
   <label class="done-check"><input type="checkbox" data-done="2"> I finished this step</label>
 </section>
 
@@ -138,10 +162,12 @@
   <h3 class="easy">The easy way: one double-click</h3>
   <ol class="do">
     <li>Open your <code>IRA</code> folder and <strong>double-click</strong> <code>Setup IRA.bat</code>.</li>
-    <li>A black window opens and installs everything IRA needs, then puts an <strong>IRA icon on your desktop</strong>. Lots of text scrolling past is normal.</li>
+    <li>A black window opens and installs everything IRA needs, then downloads IRA's <strong>offline voice</strong> (Kokoro, about 330 MB, one time only, with a progress bar) and puts an <strong>IRA icon on your desktop</strong>. Lots of text scrolling past is normal.</li>
     <li>Wait until it says <strong>Setup finished!</strong>, then press any key to close it.</li>
   </ol>
   <figure><img src="assets/steps/pip-install.svg" alt="Setup window installing IRA's packages" loading="lazy" width="640" height="260"><figcaption>Takes 5–15 minutes. Wait for <em>Setup finished!</em></figcaption></figure>
+  <div class="callout warn">Windows says <strong>"Part of this app has been blocked"</strong> or <strong>Smart App Control</strong> blocked <code>Setup IRA.bat</code>? There's no Run anyway button for this one. See <a href="#sac">Smart App Control blocked IRA</a>.</div>
+  <div class="callout tip"><strong>Voice download cut off or skipped?</strong> Setup still finishes. IRA downloads the voice during first-time setup instead, with a progress bar at the top of the welcome window. The offline voice needs Python 3.10 to 3.12; on Python 3.13 IRA uses its online voice.</div>
   <div class="callout tip">If it says <strong>Python was not found</strong>, go back to step 1 and make sure you ticked "Add python.exe to PATH". If it says <strong>Some packages failed</strong>, check your internet and double-click <code>Setup IRA.bat</code> again; it carries on from where it stopped.</div>
   <details class="explain">
     <summary>Prefer typing commands? (the manual way)</summary>
@@ -149,7 +175,9 @@
     <pre><code>py -3.11 -m venv Runtime\.venv
 Runtime\.venv\Scripts\python.exe -m pip install --upgrade pip
 Runtime\.venv\Scripts\python.exe -m pip install -r Application\requirements.txt
-Runtime\.venv\Scripts\python.exe -m playwright install chromium</code></pre>
+Runtime\.venv\Scripts\python.exe -m playwright install chromium
+Runtime\.venv\Scripts\python.exe Application\core\kokoro_setup.py</code></pre>
+    <p>The last line downloads the offline voice and should end with <em>Voice test passed</em>.</p>
   </details>
   <label class="done-check"><input type="checkbox" data-done="3"> I finished this step</label>
 </section>
@@ -206,6 +234,8 @@ Runtime\.venv\Scripts\python.exe -m playwright install chromium</code></pre>
   </ol>
   <figure><img src="assets/steps/launch-ira.svg" alt="IRA folder with 'Launch IRA (debug).bat' highlighted and a black window saying IRA is ready" loading="lazy" width="640" height="400"><figcaption>Double-click "Launch IRA (debug).bat".</figcaption></figure>
   <div class="callout tip"><strong>Every day after this:</strong> open IRA from the <strong>IRA icon on your desktop</strong> (step 3 made it). No black window. No icon? Double-click <code>Install IRA Shortcut.bat</code> once.</div>
+  <div class="callout info" id="updates"><strong>IRA updates itself.</strong> A little after it starts, and every few hours, IRA checks GitHub for a newer version and downloads it quietly. A card says <em>Update ready</em>: click <strong>Restart now</strong>, or <strong>Later</strong> and it installs when you close IRA. Your keys, memory and persona are never touched, and the old version is backed up first.
+    <br><strong>Installed IRA before December 2026?</strong> Do this once: close IRA and double-click <code>Update IRA.bat</code> in your IRA folder (if it isn't there, download it from the <a href="https://github.com/shakthiyuvan01-create/Ira-V1.0" target="_blank" rel="noopener">IRA GitHub page</a> into the folder first). After that, updates arrive on their own. To turn them off, set <code>"auto_update": false</code> in <code>Application\core\config\ui_settings.json</code>.</div>
   <label class="done-check"><input type="checkbox" data-done="7"> I finished this step</label>
 </section>
 
@@ -234,6 +264,16 @@ Runtime\.venv\Scripts\python.exe -m playwright install chromium</code></pre>
     <details><summary>The install in step 3 stopped with red text</summary><p>Usually the internet dropped. Double-click <code>Setup IRA.bat</code> again; it picks up where it stopped. If it mentions <em>Microsoft Visual C++</em>, install <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" target="_blank" rel="noopener">the Visual C++ Redistributable</a> and retry.</p></details>
     <details><summary>The black window opens and closes immediately</summary><p>Step 3 didn't finish, so <code>Runtime\.venv</code> is missing. Double-click <code>Setup IRA.bat</code> again and wait for <em>Setup finished!</em>. Also check that <code>Launch IRA (debug).bat</code> is directly inside the IRA folder, not one folder deeper.</p></details>
     <details><summary>Face unlock doesn't recognise me / the camera won't start</summary><p>Use the <strong>password</strong> option instead. Close other apps using the webcam (Zoom, Teams, Camera) and check Windows Settings → Privacy &amp; security → <strong>Camera</strong> is on for desktop apps.</p></details>
+    <details id="sac"><summary>Smart App Control blocked IRA ("Part of this app has been blocked")</summary>
+      <p><strong>Smart App Control</strong> is a Windows 11 safety feature that only runs apps Microsoft already knows. IRA is a free hobby project without a paid signing certificate, so Windows doesn't know it yet, and this message has no <em>Run anyway</em> button. Try these in order:</p>
+      <ol>
+        <li><strong>Use the one-line installer.</strong> Open PowerShell and paste:<pre><code>irm https://raw.githubusercontent.com/shakthiyuvan01-create/Ira-V1.0/main/Install-IRA.ps1 | iex</code></pre>It downloads IRA without the "from the internet" mark that Smart App Control looks for. If you already extracted IRA somewhere, type <code>$env:IRA_DIR = "C:\path\to\your\IRA"</code> and press <kbd>Enter</kbd> first, and it uses that folder.</li>
+        <li><strong>Unblock the folder you already have.</strong> Open your <code>IRA</code> folder, click the address bar, type <code>powershell</code>, press <kbd>Enter</kbd>, and paste:<pre><code>Get-ChildItem -Recurse -File | Unblock-File
+cmd /c ".\Setup IRA.bat"</code></pre></li>
+        <li><strong>The desktop IRA icon is blocked.</strong> In the same PowerShell, run <code>cmd /c ".\Install IRA Shortcut.bat"</code>. The new icon starts IRA through Python, which Smart App Control allows.</li>
+        <li><strong>Still blocked</strong>, for example <em>"An Application Control policy has blocked this file"</em>? Some of IRA's downloaded parts aren't signed, and the only fix is to turn Smart App Control off: <strong>Windows Security → App &amp; browser control → Smart App Control settings → Off</strong>. On up-to-date Windows 11 you can turn it back on later from the same page. On older versions it stays off until Windows is reset, so think it over first. Picking any option other than <strong>Off</strong> won't unblock IRA.</li>
+      </ol>
+    </details>
     <details><summary>"Windows protected your PC"</summary><p>Click <strong>More info</strong> → <strong>Run anyway</strong>. It appears because IRA is a new app Windows hasn't seen before.</p></details>
     <details><summary>IRA doesn't hear me</summary><p>Windows Settings → Privacy &amp; security → <strong>Microphone</strong> → turn on access for desktop apps. Check the right mic is the default in Sound settings.</p></details>
     <details><summary>Gemini says "API key not valid" or "quota exceeded"</summary><p>Copy the key again from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">AI Studio</a> with no spaces. "Quota" means the free limit is used up for now; IRA switches to xKiro or Ollama, and Gemini works again later.</p></details>

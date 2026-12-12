@@ -92,6 +92,9 @@ pre code{background:none;border:0;padding:0;color:inherit;font-size:14.5px;white
 .callout.tip{background:rgba(34,211,238,.08);border-color:rgba(34,211,238,.35)}
 .callout.warn{background:rgba(245,158,11,.1);border-color:rgba(245,158,11,.45)}
 .callout.phone{background:rgba(139,92,246,.1);border-color:rgba(139,92,246,.45)}
+.callout.info{background:rgba(52,211,153,.08);border-color:rgba(52,211,153,.4)}
+.callout ul{margin:.5em 0 0;padding-left:1.2em}
+.callout li{margin:.25em 0}
 details{border:1px solid var(--line);border-radius:12px;padding:0 16px;margin:10px 0;background:var(--bg2)}
 summary{cursor:pointer;padding:13px 0;font-weight:600;list-style-position:inside}
 details[open] summary{border-bottom:1px solid var(--line);margin-bottom:6px}
