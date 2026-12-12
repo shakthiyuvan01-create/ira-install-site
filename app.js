@@ -103,4 +103,13 @@
       document.body.appendChild(o);
     });
   });
+
+  // Links to a help answer (e.g. #sac) open it
+  function openFromHash() {
+    var id = location.hash.slice(1);
+    var el = id && document.getElementById(id);
+    if (el && el.tagName === "DETAILS") { el.open = true; el.scrollIntoView({ block: "start" }); }
+  }
+  window.addEventListener("hashchange", openFromHash);
+  if (document.readyState === "complete") openFromHash(); else window.addEventListener("load", openFromHash);
 })();
