@@ -231,3 +231,11 @@ details p,details ul,details ol{margin:10px 0 14px}
 @media (max-width:1000px){.cards.features{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.choices{grid-template-columns:1fr}}
 @media (max-width:640px){.sec-title{margin-top:50px}.cards.features{grid-template-columns:1fr}}
+
+/* Windows / macOS switch */
+html:not([data-os=mac]) .os-mac,html[data-os=mac] .os-win{display:none!important}
+.os-switch{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 auto 26px;flex-wrap:wrap}
+.os-label{font:500 11px var(--display);letter-spacing:.24em;text-transform:uppercase;color:var(--dim);margin-right:6px}
+.os-btn{display:inline-flex;align-items:center;gap:9px;padding:10px 20px;border-radius:4px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#c9d0d6;font:500 13px var(--display);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:all .2s}
+.os-btn:hover{color:#fff;border-color:rgba(255,255,255,.3)}
+.os-btn[aria-pressed=true]{color:var(--cyan);border-color:var(--cyan-line);background:var(--cyan-soft);box-shadow:0 0 22px rgba(0,240,255,.15)}

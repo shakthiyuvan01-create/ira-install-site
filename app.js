@@ -108,6 +108,16 @@
     document.querySelectorAll(".panel, .card, .step").forEach(function (el) { el.classList.add("reveal"); rv.observe(el); });
   }
 
+  // Windows / macOS switch
+  function setOS(o) {
+    root.dataset.os = o;
+    document.querySelectorAll("[data-os-pick]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-os-pick") === o)); });
+  }
+  setOS(root.dataset.os === "mac" ? "mac" : "win");
+  document.querySelectorAll("[data-os-pick]").forEach(function (b) {
+    b.addEventListener("click", function () { var o = b.getAttribute("data-os-pick"); setOS(o); store.set("ira-os", o); });
+  });
+
   // Copy buttons
   function fallbackCopy(text) {
     var ta = document.createElement("textarea");

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Install IRA · Your personal voice AI for Windows</title>
-<meta name="description" content="A friendly, step-by-step guide to installing IRA, the personal voice AI assistant, on a Windows PC. No experience needed.">
+<meta name="description" content="A friendly, step-by-step guide to installing IRA, the personal voice AI assistant, on a Windows PC or a Mac. No experience needed.">
 <meta name="theme-color" content="#020306">
 <meta property="og:title" content="Install IRA in minutes">
 <meta property="og:description" content="Your personal AI assistant. Install in 3 simple steps, with pictures.">
@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>try{var o=localStorage.getItem("ira-os")||(/^Mac/.test(navigator.platform||"")?"mac":"win");document.documentElement.dataset.os=o;}catch(e){}</script>
 </head>
 <body>
 <canvas id="stars" aria-hidden="true"></canvas>
@@ -46,7 +47,7 @@
 <div class="dock">
   <a class="chip" href="https://github.com/shakthiyuvan01-create/Ira-V1.0" target="_blank" rel="noopener" aria-label="IRA on GitHub"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
   <a class="chip tag on" href="#top">IRA v1.0</a>
-  <a class="chip tag" href="https://github.com/shakthiyuvan01-create/Ira-V1.0/releases/latest/download/IRA-Setup.exe"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Get .exe</a>
+  <a class="chip tag" href="#step-2"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download</a>
 </div>
 
 <section class="hero" id="top" data-sec="top">
@@ -55,7 +56,7 @@
     <img src="assets/ira.png" alt="IRA logo" class="orb-core" width="96" height="96">
   </div>
   <div class="hero-copy">
-    <p class="eyebrow">The personal voice intelligence for your Windows PC</p>
+    <p class="eyebrow">The personal voice intelligence for your PC and Mac</p>
     <h1>IRA</h1>
     <p class="sub">Meet Iris. Talk to it, ask it anything, and let it help on your PC. This page walks you through every click. No computer skills needed.</p>
     <div class="hero-cta">
@@ -65,7 +66,7 @@
     <ul class="hero-facts">
       <li><strong>3 steps</strong><span>about 20 minutes</span></li>
       <li><strong>Free</strong><span>all keys have free tiers</span></li>
-      <li><strong>Windows 10 / 11</strong><span>64-bit PC or laptop</span></li>
+      <li><strong>Windows &amp; macOS</strong><span>Windows 10/11 · macOS 12+</span></li>
     </ul>
   </div>
   <a class="scroll-cue" href="#about" aria-label="Scroll down"><span></span></a>
@@ -99,20 +100,38 @@
 
 <main class="single" id="start">
 
+<div class="os-switch" role="group" aria-label="Choose your computer">
+  <span class="os-label">Installing on</span>
+  <button type="button" class="os-btn" data-os-pick="win" aria-pressed="true"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.4v7H3zM11.5 4.3 21 3v8.4h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>Windows</button>
+  <button type="button" class="os-btn" data-os-pick="mac" aria-pressed="false"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>macOS</button>
+</div>
+
 <section class="step" id="step-1" data-step="1" data-sec="start">
-  <div class="step-head"><span class="num">1</span><div><h2>Install Python</h2><p class="meta">5 minutes · Windows 10 / 11, 64-bit</p></div></div>
+  <div class="step-head"><span class="num">1</span><div><h2>Install Python</h2><p class="meta"><span class="os-win">5 minutes · Windows 10 / 11, 64-bit</span><span class="os-mac">5 minutes · macOS 12 or newer</span></p></div></div>
+  <div class="os-win">
   <ol class="do">
     <li>Open <a href="https://www.python.org/downloads/release/python-3119/" target="_blank" rel="noopener">python.org → Python 3.11.9</a>, scroll down to <em>Files</em>, and click <strong>Windows installer (64-bit)</strong>.</li>
     <li>Open the file you downloaded. At the bottom, tick <mark>Add python.exe to PATH</mark>.</li>
     <li>Click <strong>Install Now</strong>. Wait for "Setup was successful", then click <strong>Close</strong>.</li>
   </ol>
   <figure><img src="assets/steps/python-installer.svg" alt="Python installer with 'Add python.exe to PATH' ticked and 'Install Now' highlighted" loading="lazy" width="640" height="400"><figcaption>① Tick "Add python.exe to PATH". ② Click Install Now.</figcaption></figure>
+  </div>
+  <div class="os-mac">
+  <p>Your Mac already has a Python, but it's usually too old or too new for IRA. Install <strong>Python 3.11</strong> next to it:</p>
+  <ol class="do">
+    <li>Open <a href="https://www.python.org/downloads/release/python-3119/" target="_blank" rel="noopener">python.org → Python 3.11.9</a>, scroll down to <em>Files</em>, and click <strong>macOS 64-bit universal2 installer</strong>. It works on Intel and Apple Silicon Macs.</li>
+    <li>Open the <code>.pkg</code> you downloaded and click <strong>Continue</strong> through the screens, then <strong>Install</strong>.</li>
+    <li>When it finishes, a Finder window opens. Double-click <strong>Install Certificates.command</strong> so IRA can reach the internet safely.</li>
+  </ol>
+  <div class="callout tip"><strong>Use Homebrew?</strong> <code>brew install python@3.11</code> works too. The one-line install in step 2 does this for you if Homebrew is on your Mac.</div>
+  </div>
   <div class="callout warn"><strong>Use Python 3.11.</strong> Newer versions (3.13, 3.14) can break some of IRA's parts. Already have another version? Install 3.11 as well.</div>
   <label class="done-check"><input type="checkbox" data-done="1"> I finished this step</label>
 </section>
 
 <section class="step" id="step-2" data-step="2" data-sec="install">
   <div class="step-head"><span class="num">2</span><div><h2>Install IRA</h2><p class="meta">Pick one of the two ways</p></div></div>
+  <div class="os-win">
   <div class="choices">
     <div class="choice" id="exe">
       <span class="choice-tag">Option A</span>
@@ -130,12 +149,32 @@
     </div>
   </div>
   <div class="callout warn"><strong>Smart App Control blocked the installer?</strong> It has no override for unsigned apps, so use <strong>Option B</strong> instead. It gets past Smart App Control.</div>
+  </div>
+  <div class="os-mac">
+  <div class="choices">
+    <div class="choice" id="dmg">
+      <span class="choice-tag">Option A · Apple Silicon</span>
+      <h3>Download the app</h3>
+      <p>Open <code>IRA.dmg</code> and drag <strong>IRA</strong> into <strong>Applications</strong>. Built for M1, M2, M3 and M4 Macs.</p>
+      <a class="btn primary" href="https://github.com/shakthiyuvan01-create/Ira-V1.0/releases/latest/download/IRA.dmg"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>IRA.dmg</a>
+      <p class="small-note">Always the newest version, from the same release as the Windows installer. Intel Mac? Use Option B.</p>
+    </div>
+    <div class="choice" id="quick-mac">
+      <span class="choice-tag">Option B · Intel and Apple Silicon</span>
+      <h3>One line in Terminal</h3>
+      <p>Press <kbd>⌘ Space</kbd>, type <code>Terminal</code>, press <kbd>Return</kbd>, paste this line and press <kbd>Return</kbd>:</p>
+      <pre><code>curl -fsSL https://raw.githubusercontent.com/shakthiyuvan01-create/Ira-V1.0/main/install-mac.sh | bash</code></pre>
+      <p class="small-note">It finds Python 3.11 (or installs it with Homebrew), downloads IRA into <code>~/IRA</code>, sets everything up and adds <strong>IRA</strong> to your Applications, so it's in Launchpad and Spotlight.</p>
+    </div>
+  </div>
+  </div>
   <label class="done-check"><input type="checkbox" data-done="2"> I finished this step</label>
 </section>
 
 <section class="step" id="step-3" data-step="3" data-sec="install">
   <div class="step-head"><span class="num">3</span><div><h2>Open IRA</h2><p class="meta">5 minutes, one time only</p></div></div>
-  <p>Open IRA from the <strong>IRA icon</strong> on your desktop or Start menu. A <strong>Welcome to IRA</strong> window walks you through 5 short screens. <span class="hint">Tap any picture to see it bigger.</span></p>
+  <div class="callout warn os-mac"><strong>First time on a Mac:</strong> IRA isn't signed by Apple yet, so a normal double-click says it "can't be opened". In <strong>Applications</strong>, <strong>right-click</strong> (or Control-click) IRA, choose <strong>Open</strong>, then click <strong>Open</strong> again. After that it opens normally. Allow the <strong>microphone</strong> when macOS asks.</div>
+  <p>Open IRA from the <strong>IRA icon</strong> <span class="os-win">on your desktop or Start menu</span><span class="os-mac">in Applications, Launchpad or Spotlight</span>. A <strong>Welcome to IRA</strong> window walks you through 5 short screens. <span class="hint">Tap any picture to see it bigger.</span></p>
   <div class="gallery">
     <figure><img src="assets/steps/onboarding-step1.png" alt="Welcome to IRA, screen 1: Your AI keys. Boxes for Gemini, Xkiro and Another API" loading="lazy" width="720" height="600"><figcaption><b>1 · Your AI keys.</b> Paste a free <strong>Gemini</strong> key from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>. <strong>xKiro</strong> (<a href="https://xkiro.com" target="_blank" rel="noopener">xkiro.com</a>) is an optional backup. Each box has a <em>How to get it?</em> link.</figcaption></figure>
     <figure><img src="assets/steps/onboarding-step2.png" alt="Screen 2: Install Ollama, with buttons to open the download page, check again and download the model" loading="lazy" width="720" height="600"><figcaption><b>2 · Ollama (optional).</b> Lets IRA think offline. Use <strong>OPEN OLLAMA DOWNLOAD PAGE</strong>, then <strong>CHECK AGAIN</strong>, then <strong>DOWNLOAD MODEL</strong>. You can skip it.</figcaption></figure>
@@ -151,14 +190,16 @@
 <section class="step" id="help" data-sec="help">
   <div class="step-head"><span class="num help">?</span><div><h2>Help, something broke</h2><p class="meta">Find your problem, try the fix</p></div></div>
   <div class="faq">
-    <details><summary><code>py</code> is not recognized / Python not found</summary><p>Python wasn't added to PATH. Run the Python 3.11 installer again, choose <strong>Modify</strong> → Next → tick <strong>Add Python to environment variables</strong>. Then close and reopen PowerShell.</p></details>
-    <details id="sac"><summary>Smart App Control blocked IRA ("Part of this app has been blocked")</summary>
+    <details class="os-mac"><summary>"IRA can't be opened because Apple cannot check it"</summary><p>Right-click IRA in Applications, choose <strong>Open</strong>, then <strong>Open</strong>. Still blocked? Open <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong> next to IRA.</p></details>
+    <details class="os-mac"><summary>IRA.dmg won't download (404)</summary><p>The Mac build may not be published yet. Use the Terminal one-liner (Option B) for now.</p></details>
+    <details class="os-win"><summary><code>py</code> is not recognized / Python not found</summary><p>Python wasn't added to PATH. Run the Python 3.11 installer again, choose <strong>Modify</strong> → Next → tick <strong>Add Python to environment variables</strong>. Then close and reopen PowerShell.</p></details>
+    <details id="sac" class="os-win"><summary>Smart App Control blocked IRA ("Part of this app has been blocked")</summary>
       <p>Smart App Control only runs apps Microsoft already knows, and IRA isn't signed yet, so there is no <em>Run anyway</em> button. Use the one-line install (Option B in step 2): it downloads IRA without the "from the internet" mark that Smart App Control looks for.</p>
       <p>Still blocked, for example <em>"An Application Control policy has blocked this file"</em>? The only fix is to turn it off: <strong>Windows Security → App &amp; browser control → Smart App Control settings → Off</strong>. On older Windows 11 versions it stays off until Windows is reset, so think it over first.</p>
     </details>
-    <details><summary>"Windows protected your PC"</summary><p>Click <strong>More info</strong> → <strong>Run anyway</strong>. It appears because IRA is a new app Windows hasn't seen before.</p></details>
-    <details><summary>The one-line install stopped with red text</summary><p>Usually the internet dropped. Run the same line again; it carries on from where it stopped. If it mentions <em>Microsoft Visual C++</em>, install <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" target="_blank" rel="noopener">the Visual C++ Redistributable</a> and retry.</p></details>
-    <details><summary>IRA doesn't hear me</summary><p>Windows Settings → Privacy &amp; security → <strong>Microphone</strong> → turn on access for desktop apps. Check the right mic is the default in Sound settings.</p></details>
+    <details class="os-win"><summary>"Windows protected your PC"</summary><p>Click <strong>More info</strong> → <strong>Run anyway</strong>. It appears because IRA is a new app Windows hasn't seen before.</p></details>
+    <details><summary>The one-line install stopped with red text</summary><p>Usually the internet dropped. Run the same line again; it carries on from where it stopped.<span class="os-win"> If it mentions <em>Microsoft Visual C++</em>, install <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" target="_blank" rel="noopener">the Visual C++ Redistributable</a> and retry.</span></p></details>
+    <details><summary>IRA doesn't hear me</summary><p class="os-mac">System Settings → Privacy &amp; Security → <strong>Microphone</strong> → turn on IRA (or Terminal, if you started it from there).</p><p class="os-win">Windows Settings → Privacy &amp; security → <strong>Microphone</strong> → turn on access for desktop apps. Check the right mic is the default in Sound settings.</p></details>
     <details><summary>Gemini says "API key not valid" or "quota exceeded"</summary><p>Copy the key again from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">AI Studio</a> with no spaces. "Quota" means the free limit is used up for now; IRA switches to xKiro or Ollama, and Gemini works again later.</p></details>
     <details><summary>Answers are very slow</summary><p>IRA is using offline Ollama because Gemini isn't working. Check your Gemini key and internet.</p></details>
   </div>
