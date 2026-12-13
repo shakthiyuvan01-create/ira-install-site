@@ -33,6 +33,15 @@ Then open http://localhost:8080. You can also just double-click `index.html`.
 | Starfield + orb animation, section nav, copy buttons, progress bar | `app.js` |
 | Logo and icon | `assets/ira.png`, `assets/favicon.png` |
 | Step pictures | `assets/steps/*.svg` |
+| Sample 3D files (Resources section) | `resources/models/`, thumbnails in `resources/thumbs/`, credits in `resources/CREDITS.md` |
+| 3D preview window | `viewer.js` (loads three.js from `assets/vendor/three/` only when someone opens a preview) |
+
+### Add a sample 3D file
+
+1. Check the licence first: only CC0 / public-domain files, and add a row to `resources/CREDITS.md`.
+2. Keep it under about 5 MB (GLB with 1024 px textures is a good target) and import it into IRA's 3D Studio once to be sure it opens.
+3. Put it in `resources/models/`, add a 480×360 WebP picture to `resources/thumbs/`, and copy one `<article class="res-card">` in `index.html`.
+   Update the counts on the GLB / OBJ / FBX filter buttons.
 
 Every grey command box (`<pre><code>…</code></pre>`) gets a **Copy** button automatically.
 If you add or remove a step, keep the `<input type="checkbox" data-done="N">` at the end of the step so the progress bar counts it.

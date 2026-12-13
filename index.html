@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script type="importmap">{"imports":{"three":"./assets/vendor/three/build/three.module.min.js","three/addons/":"./assets/vendor/three/examples/jsm/"}}</script>
 <script>try{var o=localStorage.getItem("ira-os")||(/^Mac/.test(navigator.platform||"")?"mac":"win");document.documentElement.dataset.os=o;}catch(e){}</script>
 </head>
 <body>
@@ -31,6 +32,7 @@
     <a class="nav-link" href="#step-1" data-nav="start">Python</a>
     <a class="nav-link" href="#step-2" data-nav="install">Install</a>
     <a class="nav-link" href="#help" data-nav="help">Help</a>
+    <a class="nav-link" href="#resources" data-nav="resources">Resources</a>
     <span class="progress" aria-hidden="true"><span id="progressFill"></span></span>
     <span class="progress-label" id="progressLabel">0 of 3 done</span>
   </nav>
@@ -42,6 +44,7 @@
   <a href="#step-1" data-rail="start"><span>03 — Python</span></a>
   <a href="#step-2" data-rail="install"><span>04 — Install</span></a>
   <a href="#help" data-rail="help"><span>05 — Help</span></a>
+  <a href="#resources" data-rail="resources"><span>06 — Resources</span></a>
 </aside>
 
 <div class="dock">
@@ -207,6 +210,167 @@
 </section>
 
 </main>
+
+<section class="resources" id="resources" data-sec="resources" aria-labelledby="res-title">
+  <div class="res-head">
+    <p class="eyebrow">Resources</p>
+    <h2 class="sec-title" id="res-title">Sample files to try IRA</h2>
+    <p class="res-lead">Free 3D models to test IRA's <strong>3D Studio</strong>. Every file opens in the Studio as it is, and every one is free to use for anything (CC0). Tap a picture to turn the model around before you download it.</p>
+  </div>
+
+  <ol class="res-how glass" aria-label="How to load a file into IRA">
+    <li><span class="res-step">01</span><div><strong>Download a file</strong><p>Pick any model below. It lands in your Downloads folder.</p></div></li>
+    <li><span class="res-step">02</span><div><strong>Open the 3D Studio</strong><p>Say <em>"Open 3D Studio"</em> to IRA, or type it.</p></div></li>
+    <li><span class="res-step">03</span><div><strong>Import it</strong><p>Click <strong>Import 3D model…</strong> or drag the file onto the Studio. You can also say <em>"Import C:\Users\<wbr>YourName\<wbr>Downloads\<wbr>velvet-chair.glb"</em>.</p></div></li>
+  </ol>
+
+  <div class="res-filter" role="group" aria-label="Show file type">
+    <button type="button" class="res-chip" data-filter="all" aria-pressed="true">All <span>10</span></button>
+    <button type="button" class="res-chip" data-filter="glb" aria-pressed="false">GLB <span>7</span></button>
+    <button type="button" class="res-chip" data-filter="obj" aria-pressed="false">OBJ <span>2</span></button>
+    <button type="button" class="res-chip" data-filter="fbx" aria-pressed="false">FBX <span>1</span></button>
+  </div>
+
+  <div class="res-grid">
+    <article class="res-card glass" data-model="resources/models/velvet-chair.glb" data-format="glb" data-name="Velvet chair">
+      <button type="button" class="res-thumb" data-preview aria-label="Preview Velvet chair in 3D"><img src="resources/thumbs/velvet-chair.webp" alt="Velvet chair, 3D model" loading="lazy" width="480" height="360"><span class="res-3d">Preview in 3D</span></button>
+      <div class="res-body">
+        <p class="res-kind">Furniture</p>
+        <h3>Velvet chair</h3>
+        <p class="res-desc">Soft fabric and wood. Good first test.</p>
+        <p class="res-meta"><span class="fmt fmt-glb">GLB</span><span>1.1 MB</span><span>15,541 triangles</span></p>
+        <p class="res-credit">By Eric Chadwick · Wayfair · CC0</p>
+        <a class="btn primary res-dl" href="resources/models/velvet-chair.glb" download><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download</a>
+      </div>
+    </article>
+    <article class="res-card glass" data-model="resources/models/study-desk.obj" data-format="obj" data-name="Study desk">
+      <button type="button" class="res-thumb" data-preview aria-label="Preview Study desk in 3D"><img src="resources/thumbs/study-desk.webp" alt="Study desk, 3D model" loading="lazy" width="480" height="360"><span class="res-3d">Preview in 3D</span></button>
+      <div class="res-body">
+        <p class="res-kind">Furniture</p>
+        <h3>Study desk</h3>
+        <p class="res-desc">Simple shapes, plain grey in the Studio (OBJ has no colours). Recolour it in the Inspector.</p>
+        <p class="res-meta"><span class="fmt fmt-obj">OBJ</span><span>22 KB</span><span>120 triangles</span></p>
+        <p class="res-credit">Made for IRA · CC0</p>
+        <a class="btn primary res-dl" href="resources/models/study-desk.obj" download><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download</a>
+      </div>
+    </article>
+    <article class="res-card glass" data-model="resources/models/flowers-in-vase.glb" data-format="glb" data-name="Flowers in a vase">
+      <button type="button" class="res-thumb" data-preview aria-label="Preview Flowers in a vase in 3D"><img src="resources/thumbs/flowers-in-vase.webp" alt="Flowers in a vase, 3D model" loading="lazy" width="480" height="360"><span class="res-3d">Preview in 3D</span></button>
+      <div class="res-body">
+        <p class="res-kind">Plant</p>
+        <h3>Flowers in a vase</h3>
+        <p class="res-desc">See-through glass and leaves with cut-outs.</p>
+        <p class="res-meta"><span class="fmt fmt-glb">GLB</span><span>1.6 MB</span><span>14,036 triangles</span></p>
+        <p class="res-credit">By Eric Chadwick, Rico Cilliers · CC0</p>
+        <a class="btn primary res-dl" href="resources/models/flowers-in-vase.glb" download><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download</a>
+      </div>
+    </article>
+    <article class="res-card glass" data-model="resources/models/robot-buddy.fbx" data-format="fbx" data-name="Robot buddy">
+      <button type="button" class="res-thumb" data-preview aria-label="Preview Robot buddy in 3D"><img src="resources/thumbs/robot-buddy.webp" alt="Robot buddy, 3D model" loading="lazy" width="480" height="360"><span class="res-3d">Preview in 3D</span></button>
+      <div class="res-body">
+        <p class="res-kind">Character</p>
+        <h3>Robot buddy</h3>
+        <p class="res-desc">A small character in FBX, the format most games use.</p>
+        <p class="res-meta"><span class="fmt fmt-fbx">FBX</span><span>907 KB</span><span>7,256 triangles</span></p>
+        <p class="res-credit">Made for IRA · CC0</p>
+        <a class="btn primary res-dl" href="resources/models/robot-buddy.fbx" download><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download</a>
+      </div>
+    </article>
+    <article class="res-card glass" data-model="resources/models/toy-car.glb" data-format="glb" data-name="Toy car">
+      <button type="button" class="res-thumb" data-preview aria-label="Preview Toy car in 3D"><img src="resources/thumbs/toy-car.webp" alt="Toy car, 3D model" loading="lazy" width="480" height="360"><span class="res-3d">Preview in 3D</span></button>
+      <div class="res-body">
+        <p class="res-kind">Vehicle</p>
+        <h3>Toy car</h3>
+        <p class="res-desc">Shiny paint, chrome and glass. The heaviest file here.</p>
+        <p class="res-meta"><span class="fmt fmt-glb">GLB</span><span>1.0 MB</span><span>20,969 triangles</span></p>
+        <p class="res-credit">By Guido Odendahl, Eric Chadwick · CC0</p>
+        <a class="btn primary res-dl" href="resources/models/toy-car.glb" download><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download</a>
+      </div>
+    </article>
+    <article class="res-card glass" data-model="resources/models/boom-box.glb" data-format="glb" data-name="Boom box">
+      <button type="button" class="res-thumb" data-preview aria-label="Preview Boom box in 3D"><img src="resources/thumbs/boom-box.webp" alt="Boom box, 3D model" loading="lazy" width="480" height="360"><span class="res-3d">Preview in 3D</span></button>
+      <div class="res-body">
+        <p class="res-kind">Gadget</p>
+        <h3>Boom box</h3>
+        <p class="res-desc">Glowing buttons and detailed textures.</p>
+        <p class="res-meta"><span class="fmt fmt-glb">GLB</span><span>514 KB</span><span>6,036 triangles</span></p>
+        <p class="res-credit">By Microsoft · CC0</p>
+        <a class="btn primary res-dl" href="resources/models/boom-box.glb" download><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download</a>
+      </div>
+    </article>
+    <article class="res-card glass" data-model="resources/models/lantern.glb" data-format="glb" data-name="Street lantern">
+      <button type="button" class="res-thumb" data-preview aria-label="Preview Street lantern in 3D"><img src="resources/thumbs/lantern.webp" alt="Street lantern, 3D model" loading="lazy" width="480" height="360"><span class="res-3d">Preview in 3D</span></button>
+      <div class="res-body">
+        <p class="res-kind">Outdoor</p>
+        <h3>Street lantern</h3>
+        <p class="res-desc">Tall and thin. Try scaling and rotating it.</p>
+        <p class="res-meta"><span class="fmt fmt-glb">GLB</span><span>807 KB</span><span>5,394 triangles</span></p>
+        <p class="res-credit">By sbtron · Microsoft · CC0</p>
+        <a class="btn primary res-dl" href="resources/models/lantern.glb" download><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download</a>
+      </div>
+    </article>
+    <article class="res-card glass" data-model="resources/models/water-bottle.glb" data-format="glb" data-name="Water bottle">
+      <button type="button" class="res-thumb" data-preview aria-label="Preview Water bottle in 3D"><img src="resources/thumbs/water-bottle.webp" alt="Water bottle, 3D model" loading="lazy" width="480" height="360"><span class="res-3d">Preview in 3D</span></button>
+      <div class="res-body">
+        <p class="res-kind">Everyday</p>
+        <h3>Water bottle</h3>
+        <p class="res-desc">Metal and printed label.</p>
+        <p class="res-meta"><span class="fmt fmt-glb">GLB</span><span>363 KB</span><span>4,510 triangles</span></p>
+        <p class="res-credit">By Microsoft · CC0</p>
+        <a class="btn primary res-dl" href="resources/models/water-bottle.glb" download><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download</a>
+      </div>
+    </article>
+    <article class="res-card glass" data-model="resources/models/avocado.glb" data-format="glb" data-name="Avocado">
+      <button type="button" class="res-thumb" data-preview aria-label="Preview Avocado in 3D"><img src="resources/thumbs/avocado.webp" alt="Avocado, 3D model" loading="lazy" width="480" height="360"><span class="res-3d">Preview in 3D</span></button>
+      <div class="res-body">
+        <p class="res-kind">Food</p>
+        <h3>Avocado</h3>
+        <p class="res-desc">Tiny file, loads instantly.</p>
+        <p class="res-meta"><span class="fmt fmt-glb">GLB</span><span>223 KB</span><span>682 triangles</span></p>
+        <p class="res-credit">By Microsoft · CC0</p>
+        <a class="btn primary res-dl" href="resources/models/avocado.glb" download><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download</a>
+      </div>
+    </article>
+    <article class="res-card glass" data-model="resources/models/torus-knot.obj" data-format="obj" data-name="Torus knot">
+      <button type="button" class="res-thumb" data-preview aria-label="Preview Torus knot in 3D"><img src="resources/thumbs/torus-knot.webp" alt="Torus knot, 3D model" loading="lazy" width="480" height="360"><span class="res-3d">Preview in 3D</span></button>
+      <div class="res-body">
+        <p class="res-kind">Shape</p>
+        <h3>Torus knot</h3>
+        <p class="res-desc">A smooth curvy shape for checking lighting.</p>
+        <p class="res-meta"><span class="fmt fmt-obj">OBJ</span><span>473 KB</span><span>4,096 triangles</span></p>
+        <p class="res-credit">Made for IRA · CC0</p>
+        <a class="btn primary res-dl" href="resources/models/torus-knot.obj" download><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download</a>
+      </div>
+    </article>
+
+  </div>
+  <p class="res-note">GLB keeps colours and textures and is the best choice for IRA. OBJ files come in as plain shapes you can recolour. Credits and licences for every file: <a href="resources/CREDITS.md">CREDITS.md</a>.</p>
+
+  <h2 class="sec-title res-sub">More test files</h2>
+  <div class="soon-grid">
+    <article class="soon-card">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+      <div><span class="soon-tag">Coming soon</span><h3>Voice command cheat sheet</h3><p>A one-page PDF of things to say to IRA, grouped by task. Print it and keep it by your desk.</p></div>
+    </article>
+    <article class="soon-card">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 8h3l2-3h6l2 3h3v11H4zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
+      <div><span class="soon-tag">Coming soon</span><h3>Camera vision test photos</h3><p>Photos of everyday objects, text and hand signs to check what IRA sees through your webcam.</p></div>
+    </article>
+    <article class="soon-card">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M14 3H6v18h12V7zM14 3v4h4M9 12h6M9 16h6"/></svg>
+      <div><span class="soon-tag">Coming soon</span><h3>Files to summarise</h3><p>Short PDFs and Word files to try "summarise this file" and "what does this say about…".</p></div>
+    </article>
+    <article class="soon-card">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 4h16v16H4zM4 10h16M4 15h16M10 4v16"/></svg>
+      <div><span class="soon-tag">Coming soon</span><h3>Spreadsheets to sort</h3><p>A small sales and expenses sheet to try "filter", "sort" and "add up" with your voice.</p></div>
+    </article>
+    <article class="soon-card">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 7.5v9L12 21l8-4.5v-9zM4 7.5 12 12l8-4.5M12 12v9"/></svg>
+      <div><span class="soon-tag">Coming soon</span><h3>Ready-made Studio scenes</h3><p>Saved 3D Studio scenes (a desk setup, a room) that open with one click in IRA.</p></div>
+    </article>
+  </div>
+  <p class="res-more">More sample files coming soon. <a href="https://github.com/shakthiyuvan01-create/Ira-V1.0/issues/new?title=Sample%20file%20idea%3A%20&amp;body=What%20file%20would%20help%20you%20test%20IRA%3F%0A%0AWhat%20would%20you%20try%20with%20it%3F" target="_blank" rel="noopener">Suggest one on GitHub</a></p>
+</section>
 
 <footer class="footer">
   <p class="foot-brand"><span class="dot"></span>IRA</p>

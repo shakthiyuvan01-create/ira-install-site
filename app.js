@@ -105,7 +105,7 @@
     var rv = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); rv.unobserve(e.target); } });
     }, { rootMargin: "0px 0px -8% 0px" });
-    document.querySelectorAll(".panel, .card, .step").forEach(function (el) { el.classList.add("reveal"); rv.observe(el); });
+    document.querySelectorAll(".panel, .card, .step, .res-card").forEach(function (el) { el.classList.add("reveal"); rv.observe(el); });
   }
 
   // Windows / macOS switch
@@ -199,6 +199,38 @@
       var esc = function (e) { if (e.key === "Escape") close(); };
       o.addEventListener("click", close); document.addEventListener("keydown", esc);
       document.body.appendChild(o);
+    });
+  });
+
+  // Resources: filter by file type, and a 3D preview that loads only when asked for
+  var chips = document.querySelectorAll("[data-filter]");
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      var f = chip.getAttribute("data-filter");
+      chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c === chip)); });
+      document.querySelectorAll(".res-card").forEach(function (card) {
+        card.hidden = f !== "all" && card.getAttribute("data-format") !== f;
+      });
+    });
+  });
+  var viewer = null;
+  document.querySelectorAll("[data-preview]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var card = btn.closest(".res-card");
+      var opener = btn;
+      viewer = viewer || import("./viewer.js");
+      viewer.then(function (v) {
+        v.open({
+          url: card.getAttribute("data-model"),
+          format: card.getAttribute("data-format"),
+          name: card.getAttribute("data-name"),
+          meta: card.querySelector(".res-kind").textContent + " · " + card.getAttribute("data-format").toUpperCase(),
+          onClose: function () { opener.focus(); }
+        });
+      }, function () {
+        viewer = null;
+        location.href = card.getAttribute("data-model");   // no 3D support: just download it
+      });
     });
   });
 
