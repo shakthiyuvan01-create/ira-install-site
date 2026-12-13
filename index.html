@@ -1,65 +1,101 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Install IRA · Your personal AI assistant</title>
+<title>Install IRA · Your personal voice AI for Windows</title>
 <meta name="description" content="A friendly, step-by-step guide to installing IRA, the personal voice AI assistant, on a Windows PC. No experience needed.">
-<meta name="theme-color" content="#0b0d1f">
+<meta name="theme-color" content="#020306">
 <meta property="og:title" content="Install IRA in minutes">
 <meta property="og:description" content="Your personal AI assistant. Follow 8 simple steps, with pictures.">
 <meta property="og:image" content="assets/ira.png">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<script>try{var t=localStorage.getItem("ira-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
+<canvas id="stars" aria-hidden="true"></canvas>
 <a class="skip" href="#start">Skip to the steps</a>
 
 <header class="topbar">
-  <a class="brand" href="#top"><img src="assets/favicon.png" alt="" width="28" height="28"> IRA</a>
-  <div class="progress" aria-hidden="true"><span id="progressFill"></span></div>
-  <span class="progress-label" id="progressLabel">0 of 8 done</span>
-  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Light / dark">
-    <svg class="sun" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
-    <svg class="moon" viewBox="0 0 24 24" width="20" height="20"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg>
-  </button>
+  <nav class="pill" aria-label="Sections">
+    <a class="brand" href="#top"><span class="dot"></span>IRA</a>
+    <span class="sep" aria-hidden="true"></span>
+    <a class="nav-link" href="#top" data-nav="top">Iris</a>
+    <a class="nav-link" href="#about" data-nav="about">Core</a>
+    <a class="nav-link" href="#exe" data-nav="exe">Download</a>
+    <a class="nav-link" href="#quick" data-nav="quick">One-line</a>
+    <a class="nav-link" href="#step-1" data-nav="start">Steps</a>
+    <a class="nav-link" href="#help" data-nav="help">Help</a>
+    <span class="progress" aria-hidden="true"><span id="progressFill"></span></span>
+    <span class="progress-label" id="progressLabel">0 of 8 done</span>
+  </nav>
 </header>
 
-<section class="hero" id="top">
-  <div class="orb" aria-hidden="true"></div>
-  <img src="assets/ira.png" alt="IRA logo" class="hero-logo" width="220" height="220">
-  <h1>Meet <span class="grad">IRA</span></h1>
-  <p class="tagline">Your personal AI assistant, installable in minutes.</p>
-  <p class="sub">Talk to it, ask it anything, and let it help on your PC. This page walks you through every click. No computer skills needed.</p>
-  <div class="hero-cta">
-    <a class="btn primary" href="#step-1">Start installing ↓</a>
-    <a class="btn ghost" href="https://github.com/shakthiyuvan01-create/Ira-V1.0" target="_blank" rel="noopener">View on GitHub</a>
+<aside class="rail" aria-hidden="true">
+  <a href="#top" data-rail="top"><span>01 — Iris</span></a>
+  <a href="#about" data-rail="about"><span>02 — Core</span></a>
+  <a href="#exe" data-rail="exe"><span>03 — Download</span></a>
+  <a href="#quick" data-rail="quick"><span>04 — One-line</span></a>
+  <a href="#step-1" data-rail="start"><span>05 — Steps</span></a>
+  <a href="#help" data-rail="help"><span>06 — Help</span></a>
+</aside>
+
+<div class="dock">
+  <a class="chip" href="https://github.com/shakthiyuvan01-create/Ira-V1.0" target="_blank" rel="noopener" aria-label="IRA on GitHub"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+  <a class="chip tag on" href="#top">IRA v1.0</a>
+  <a class="chip tag" href="#exe"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Get .exe</a>
+</div>
+
+<section class="hero" id="top" data-sec="top">
+  <div class="orb-wrap">
+    <canvas id="orb" aria-hidden="true"></canvas>
+    <img src="assets/ira.png" alt="IRA logo" class="orb-core" width="96" height="96">
   </div>
-  <ul class="hero-facts">
-    <li><strong>⏱ 30–45 min</strong><span>mostly waiting for downloads</span></li>
-    <li><strong>💸 Free</strong><span>all keys have free tiers</span></li>
-    <li><strong>🪟 Windows 10/11</strong><span>64-bit PC or laptop</span></li>
-  </ul>
+  <div class="hero-copy">
+    <p class="eyebrow">The personal voice intelligence for your Windows PC</p>
+    <h1>IRA</h1>
+    <p class="sub">Meet Iris. Talk to it, ask it anything, and let it help on your PC. This page walks you through every click. No computer skills needed.</p>
+    <div class="hero-cta">
+      <a class="btn primary" href="#exe"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download .exe</a>
+      <a class="btn ghost" href="#step-1">Step-by-step guide</a>
+    </div>
+    <ul class="hero-facts">
+      <li><strong>30–45 min</strong><span>mostly downloads</span></li>
+      <li><strong>Free</strong><span>all keys have free tiers</span></li>
+      <li><strong>Windows 10 / 11</strong><span>64-bit PC or laptop</span></li>
+    </ul>
+  </div>
+  <a class="scroll-cue" href="#about" aria-label="Scroll down"><span></span></a>
 </section>
 
-<section class="features" aria-labelledby="how">
-  <h2 id="how">How IRA works</h2>
+<section class="about" id="about" data-sec="about" aria-labelledby="how">
+  <div class="glass panel">
+    <h2 id="how">What is IRA?</h2>
+    <p>IRA (Iris) is a personal voice assistant that lives on your Windows desktop. It listens, thinks with Gemini, falls back to offline Ollama, and speaks back with its own bundled voice.</p>
+    <p>It remembers what matters to you, recognises your face, and keeps itself up to date.</p>
+    <ul class="tags">
+      <li>Voice HUD</li><li class="hi">Knowledge Galaxy</li><li>Face unlock</li>
+      <li class="hi">Offline Kokoro voice</li><li>Ollama backup brain</li><li class="hi">Auto-update</li>
+    </ul>
+  </div>
   <div class="cards">
-    <article class="card">
-      <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><defs><linearGradient id="fg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><circle cx="32" cy="32" r="28" fill="none" stroke="url(#fg1)" stroke-width="3"/><g stroke="url(#fg1)" stroke-width="4" stroke-linecap="round"><path d="M18 32v0M25 24v16M32 18v28M39 24v16M46 32v0"/></g></svg>
+    <article class="card glass">
+      <span class="card-idx">01</span>
       <h3>Voice HUD</h3>
       <p>Just talk. A glowing orb listens, thinks and answers out loud, in any language. You can type too.</p>
     </article>
-    <article class="card">
-      <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><g fill="url(#fg1)"><circle cx="32" cy="32" r="6"/><circle cx="12" cy="20" r="4"/><circle cx="52" cy="16" r="3"/><circle cx="50" cy="46" r="4"/><circle cx="16" cy="48" r="3"/></g><g stroke="url(#fg1)" stroke-width="1.5" opacity=".7"><path d="M32 32L12 20M32 32L52 16M32 32L50 46M32 32L16 48M12 20L16 48"/></g></svg>
+    <article class="card glass">
+      <span class="card-idx">02</span>
       <h3>Knowledge Galaxy</h3>
       <p>Everything IRA learns about you becomes a 3D star map of notes you can explore and search.</p>
     </article>
-    <article class="card">
-      <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><g fill="none" stroke="url(#fg1)" stroke-width="3" stroke-linecap="round"><path d="M8 20V12a4 4 0 0 1 4-4h8M44 8h8a4 4 0 0 1 4 4v8M56 44v8a4 4 0 0 1-4 4h-8M20 56h-8a4 4 0 0 1-4-4v-8"/><circle cx="32" cy="28" r="9"/><path d="M18 50c3-8 9-11 14-11s11 3 14 11"/></g></svg>
+    <article class="card glass">
+      <span class="card-idx">03</span>
       <h3>Face unlock</h3>
       <p>IRA can recognise your face through the webcam and unlock itself, with a password as backup.</p>
     </article>
@@ -104,23 +140,23 @@
   </details>
 </section>
 
-<section class="step intro" id="exe">
+<section class="step intro feature-step" id="exe" data-sec="exe">
   <h2>Easiest way: download the installer</h2>
   <p>No Python, Git or PowerShell needed. Download IRA, double-click it and click <strong>Next</strong> a few times. It installs just for you (no admin password) and adds IRA to the Start menu.</p>
-  <p><a class="btn primary" href="https://github.com/shakthiyuvan01-create/Ira-V1.0/releases/latest/download/IRA-Setup.exe">⬇ Download IRA-Setup.exe</a> <a class="btn ghost" href="https://github.com/shakthiyuvan01-create/Ira-V1.0/releases/latest" target="_blank" rel="noopener">Release notes</a></p>
+  <p><a class="btn primary" href="https://github.com/shakthiyuvan01-create/Ira-V1.0/releases/latest/download/IRA-Setup.exe"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download IRA-Setup.exe</a> <a class="btn ghost" href="https://github.com/shakthiyuvan01-create/Ira-V1.0/releases/latest" target="_blank" rel="noopener">Release notes</a></p>
   <p>About 1 GB, always the newest version. When it finishes, IRA opens its setup screens; carry on at <a href="#step-4">step 4</a>.</p>
   <div class="callout warn"><strong>"Windows protected your PC"?</strong> Click <strong>More info → Run anyway</strong>. If <strong>Smart App Control</strong> is on, it blocks the installer with no override because it isn't signed yet; use the one-line install below instead.</div>
   <div class="callout tip"><strong>New version?</strong> Run the newest IRA-Setup.exe over the old one. It keeps your keys, memory and persona.</div>
 </section>
 
-<section class="step intro" id="quick">
+<section class="step intro feature-step" id="quick" data-sec="quick">
   <h2>Fastest way: one line, does steps 1 to 3 for you</h2>
   <p>Recommended on Windows 11, because it also gets past <strong>Smart App Control</strong>. Open the Start menu, type <code>PowerShell</code>, press <kbd>Enter</kbd>, then paste this line and press <kbd>Enter</kbd>:</p>
   <pre><code>irm https://raw.githubusercontent.com/shakthiyuvan01-create/Ira-V1.0/main/Install-IRA.ps1 | iex</code></pre>
   <p>It installs Python 3.11 if needed, downloads IRA into <code>C:\Users\YourName\IRA</code>, runs the setup and puts an <strong>IRA icon on your desktop</strong>. When it says <em>Setup finished!</em>, tick steps 1 to 3 and carry on at <a href="#step-4">step 4</a>.</p>
 </section>
 
-<section class="step" id="step-1" data-step="1">
+<section class="step" id="step-1" data-step="1" data-sec="start">
   <div class="step-head"><span class="num">1</span><div><h2>Install Python</h2><p class="meta">⏱ 5 minutes · Python is the language IRA is written in</p></div></div>
   <ol class="do">
     <li>Open <a href="https://www.python.org/downloads/release/python-3119/" target="_blank" rel="noopener">python.org → Python 3.11.9</a>, scroll down to <em>Files</em>, and click <strong>Windows installer (64-bit)</strong>.</li>
@@ -256,7 +292,7 @@ Runtime\.venv\Scripts\python.exe Application\core\kokoro_setup.py</code></pre>
   <div class="celebrate" id="celebrate" hidden>🎉 <strong>You did it!</strong> IRA is installed. Try saying <em>"What's the weather today?"</em> or <em>"Open Notepad and type hello"</em>.</div>
 </section>
 
-<section class="step" id="help">
+<section class="step" id="help" data-sec="help">
   <div class="step-head"><span class="num help">?</span><div><h2>Help, something broke</h2><p class="meta">Find your problem, try the fix</p></div></div>
   <div class="faq">
     <details><summary><code>py</code> is not recognized / Python not found</summary><p>Python wasn't added to PATH. Run the Python 3.11 installer again, choose <strong>Modify</strong> → Next → tick <strong>Add Python to environment variables</strong>. Then close and reopen PowerShell.</p></details>
@@ -287,7 +323,7 @@ cmd /c ".\Setup IRA.bat"</code></pre></li>
 </div>
 
 <footer class="footer">
-  <img src="assets/favicon.png" alt="" width="32" height="32">
+  <p class="foot-brand"><span class="dot"></span>IRA</p>
   <p><a href="https://github.com/shakthiyuvan01-create/Ira-V1.0" target="_blank" rel="noopener">IRA on GitHub</a> · Built by Yuvan</p>
   <p class="small">IRA is a personal project. Gemini, xKiro, Ollama and Python are their owners' products.</p>
 </footer>

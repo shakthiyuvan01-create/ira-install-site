@@ -30,7 +30,7 @@ Then open http://localhost:8080. You can also just double-click `index.html`.
 | --- | --- |
 | Any step's text, links or commands | `index.html`. Each step is a `<section class="step" id="step-N">` |
 | Colours, fonts, spacing | `styles.css` (colours are at the top, in `:root`) |
-| Copy buttons, progress bar, dark/light toggle | `app.js` |
+| Starfield + orb animation, section nav, copy buttons, progress bar | `app.js` |
 | Logo and icon | `assets/ira.png`, `assets/favicon.png` |
 | Step pictures | `assets/steps/*.svg` |
 
