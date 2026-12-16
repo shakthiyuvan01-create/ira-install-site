@@ -1,4 +1,4 @@
-/* IRA install guide: deep-space HUD theme */
+/* AURON install guide: deep-space HUD theme */
 :root{
   --bg:#020306;--text:#f4f4f5;--muted:#9ba3ae;--dim:#5b6470;
   --cyan:#00f0ff;--cyan-soft:rgba(0,240,255,.08);--cyan-line:rgba(0,240,255,.4);
@@ -240,7 +240,7 @@ html:not([data-os=mac]) .os-mac,html[data-os=mac] .os-win{display:none!important
 .os-btn:hover{color:#fff;border-color:rgba(255,255,255,.3)}
 .os-btn[aria-pressed=true]{color:var(--cyan);border-color:var(--cyan-line);background:var(--cyan-soft);box-shadow:0 0 22px rgba(0,240,255,.15)}
 
-/* resources: sample files to try IRA */
+/* resources: sample files to try AURON */
 .resources{max-width:1120px;margin:0 auto;padding:40px 20px 30px}
 .res-head{text-align:center;max-width:720px;margin:0 auto}
 .res-head .sec-title{margin:0 0 14px}

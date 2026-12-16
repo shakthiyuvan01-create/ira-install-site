@@ -1,6 +1,6 @@
-// IRA install guide: a small 3D viewer for the sample files in resources/.
+// AURON install guide: a small 3D viewer for the sample files in resources/.
 // Loaded only when someone clicks "Preview in 3D", so the page itself stays light.
-// Uses the same three.js loaders (GLTF, OBJ, FBX) that IRA's 3D Studio uses.
+// Uses the same three.js loaders (GLTF, OBJ, FBX) that AURON's 3D Studio uses.
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
@@ -14,7 +14,7 @@ export function loadModel(url, format) {
   const loader = format === "fbx" ? new FBXLoader() : format === "obj" ? new OBJLoader() : new GLTFLoader();
   return loader.loadAsync(url).then(res => {
     const obj = res.scene || res;
-    // OBJ files carry no materials (IRA's Studio shows them plain too), so give them a neutral one.
+    // OBJ files carry no materials (AURON's Studio shows them plain too), so give them a neutral one.
     if (format === "obj") obj.traverse(o => { if (o.isMesh) o.material = OBJ_MATERIAL(); });
     let triangles = 0;
     obj.traverse(o => {
@@ -47,7 +47,7 @@ export function makeStage(canvas, { transparent = false } = {}) {
 
   function show(obj) {
     holder.clear();
-    // Same normalising as IRA's Studio: longest side 2 units, centred, standing on the floor.
+    // Same normalising as AURON's Studio: longest side 2 units, centred, standing on the floor.
     const box = new THREE.Box3().setFromObject(obj), size = box.getSize(new THREE.Vector3());
     const k = 2 / Math.max(size.x, size.y, size.z), c = box.getCenter(new THREE.Vector3());
     obj.scale.multiplyScalar(k);

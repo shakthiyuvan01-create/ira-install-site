@@ -1,4 +1,4 @@
-// IRA install guide: starfield + orb, section nav, copy buttons, step progress, active step in sidebar, image zoom.
+// AURON install guide: starfield + orb, section nav, copy buttons, step progress, active step in sidebar, image zoom.
 (function () {
   "use strict";
   var root = document.documentElement;
@@ -115,7 +115,7 @@
   }
   setOS(root.dataset.os === "mac" ? "mac" : "win");
   document.querySelectorAll("[data-os-pick]").forEach(function (b) {
-    b.addEventListener("click", function () { var o = b.getAttribute("data-os-pick"); setOS(o); store.set("ira-os", o); });
+    b.addEventListener("click", function () { var o = b.getAttribute("data-os-pick"); setOS(o); store.set("auron-os", o); });
   });
 
   // Copy buttons
@@ -148,7 +148,7 @@
   var boxes = Array.prototype.slice.call(document.querySelectorAll("input[data-done]"));
   var total = boxes.length;
   var saved = {};
-  try { saved = JSON.parse(store.get("ira-progress") || "{}") || {}; } catch (e) {}
+  try { saved = JSON.parse(store.get("auron-progress") || "{}") || {}; } catch (e) {}
   function render() {
     var n = 0;
     boxes.forEach(function (b) {
@@ -167,7 +167,7 @@
     b.checked = !!saved[b.getAttribute("data-done")];
     b.addEventListener("change", function () {
       saved[b.getAttribute("data-done")] = b.checked;
-      store.set("ira-progress", JSON.stringify(saved));
+      store.set("auron-progress", JSON.stringify(saved));
       render();
     });
   });
