@@ -21,7 +21,7 @@ Licences were read from each model's `metadata.json` in the Khronos repository. 
 (attribution required) or under other licences were left out on purpose.
 
 Every file was checked by importing it into AURON's own 3D Studio (three.js r128 loaders, as shipped in
-`Ira-V1.0/Application/assets/studio`). All ten import without errors.
+`AURON/Application/assets/studio`). All ten import without errors.
 
 Thumbnails in `resources/thumbs/` were rendered from these files and share their licence.
 
